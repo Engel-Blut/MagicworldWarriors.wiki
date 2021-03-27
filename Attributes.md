@@ -35,3 +35,11 @@ Magic attributes can be neutral, offensive, defensive or support, but they can a
 * Beast -> Ofensive and Support
 * Minerals -> Defensive
 * Time -> Support
+
+
+> **Being planned for future updates**
+* Sound
+* Life
+* Gravity
+* Sealing
+* Space
