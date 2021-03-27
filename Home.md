@@ -1,6 +1,6 @@
+![image](https://i.imgur.com/0Y2mdgY.png)
 
                                              Welcome to the MagicWorld mod wiki
 
 Mod in constant development, if you find an error report and if you have an idea make a ticket, it may be used:)
 
-               ![image](https://i.imgur.com/0Y2mdgY.png)
