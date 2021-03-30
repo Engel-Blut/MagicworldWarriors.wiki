@@ -2,7 +2,7 @@
 
 Following the Achievements you acquire the knowledge to use a magical attribute star.
 
-Magic attributes can be neutral, offensive, defensive or support, but they can also be a mixture of two types of set attributes.
+Magic attributes can be offensive, defensive or support.
 
 ***
 
@@ -18,21 +18,21 @@ Magic attributes can be neutral, offensive, defensive or support, but they can a
 
 > **Elemental**
 * Earth -> Defensive
-* Water -> Defensive and Support
-* Wind -> Ofensive and Support
+* Water -> Defensive
+* Wind -> Ofensive
 * Fire -> Ofensive
 
 > **Combination**
-* Lightning (Fire-Wind) -> Ofensive and Support
+* Lightning (Fire-Wind) -> Ofensive
 * Explosion (Fire-Earth) -> Ofensive
 * Ice (Water-Wind) -> Defensive
-* Plant (Water-Earth) -> Defensive And Support
+* Plant (Water-Earth) -> Defensive
 
 > **Irregular**
 * Light -> Ofensive
 * Darkness -> Ofensive
-* Permeation -> Defensive and Support
-* Beast -> Ofensive and Support
+* Permeation -> Support
+* Beast -> Ofensive
 * Minerals -> Defensive
 * Time -> Support
 
