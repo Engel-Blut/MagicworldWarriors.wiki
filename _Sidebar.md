@@ -12,7 +12,8 @@
 * [📜 Spells](https://github.com/Engel-Blut/MagicWorld/wiki/Spells)
 
 * [![a](https://i.imgur.com/YxYIcJP.png) Items](https://github.com/Engel-Blut/MagicWorld/wiki/Items)
-
+* [![](https://i.imgur.com/H8CvZxV.png) Blocks]()
+* [🌎 World generation and structures]()
 
 
 
