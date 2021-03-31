@@ -1,5 +1,29 @@
+Every magic Attribute has five spells being them and what they do.
+
+
+***
 * [✨ Aura](https://github.com/Engel-Blut/MagicWorld/wiki/Aura)
+
+his mana mixed with the essence of his magical attribute and converted into a kind of skin, thus guaranteeing abilities.
+
+***
 * [⚔️ Attack](https://github.com/Engel-Blut/MagicWorld/wiki/Attack)
+
+Your mana is converted into a shot or creates equipment that gives you combat skills.
+
+***
 * [🛡️ Defense](https://github.com/Engel-Blut/MagicWorld/wiki/Defense)
+Your mana is converted into a shot or creates equipment that gives you defense skills.
+
+***
 * [🧰 Supplementary](https://github.com/Engel-Blut/MagicWorld/wiki/Supplementary)
+
+Your mana creates an effect on you or it can also create on close friends ensuring support skills, which can be healing for example.
+
+***
 * [🍀 Natural](https://github.com/Engel-Blut/MagicWorld/wiki/Natural)
+
+Natural spells use their natural mana they have collected to guarantee you attacks, defenses or supports of gigantic levels.
+
+
+
