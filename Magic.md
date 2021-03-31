@@ -1,3 +1,2 @@
 To do magic you need to have an [Attribute](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes) that is acquired using a [Star](https://github.com/Engel-Blut/MagicWorld/wiki/Star) after that having the [Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/Grimoire-and-Mana) use the "Choose Magic Spell" button to choose which type of [Spells](https://github.com/Engel-Blut/MagicWorld/wiki/Spells) you want and to activate the [Spells](https://github.com/Engel-Blut/MagicWorld/wiki/Spells) use the "Use Magic" button
-
  
