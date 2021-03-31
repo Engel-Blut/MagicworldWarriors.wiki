@@ -5,6 +5,7 @@
 * [🖋️ changelog](https://github.com/Engel-Blut/MagicWorld/wiki/changelog)
 
 ***
+
 ### **🎮 Gameplay**
 
 * [📕 Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/Grimoire-and-Mana)
@@ -12,8 +13,8 @@
 * [📜 Spells](https://github.com/Engel-Blut/MagicWorld/wiki/Spells)
 * [👑 Relics](https://github.com/Engel-Blut/MagicWorld/wiki/Relics) 
 * [![a](https://i.imgur.com/YxYIcJP.png) Items](https://github.com/Engel-Blut/MagicWorld/wiki/Items)
-* [![](https://i.imgur.com/H8CvZxV.png) Blocks]()
-* [🌎 World generation and structures]()
+* [![](https://i.imgur.com/H8CvZxV.png) Blocks](https://github.com/Engel-Blut/MagicWorld/wiki/Blocks)
+* [🌎 World generation and structures](https://github.com/Engel-Blut/MagicWorld/wiki/World-generation-and-structures)
 
 
 
