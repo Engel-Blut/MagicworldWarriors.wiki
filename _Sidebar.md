@@ -1,6 +1,7 @@
 ## **🗂️ Gettings started**
 
 * [🏛️ Home](https://github.com/Engel-Blut/MagicWorld/wiki)
+* [⚙️ Download e configurações](https://github.com/Engel-Blut/MagicWorld/wiki/download-settings)
 
 ***
 
