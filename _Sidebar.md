@@ -21,4 +21,7 @@
 
 ***
 
-##
+##Others
+* [🧭 World generation and structures](https://github.com/Engel-Blut/MagicWorld/wiki)
+* [![a](https://i.imgur.com/YxYIcJP.png)](https://github.com/Engel-Blut/MagicWorld/wiki)
+* [](https://github.com/Engel-Blut/MagicWorld/wiki)
