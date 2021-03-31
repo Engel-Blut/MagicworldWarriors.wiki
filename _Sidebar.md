@@ -1,10 +1,11 @@
-## **🗂️ Gettings started**
+### **🗂️ Information**
 
 * [🏛️ Home](https://github.com/Engel-Blut/MagicWorld/wiki)
 * [⚙️ Download e configurações](https://github.com/Engel-Blut/MagicWorld/wiki/download-settings)
+* [🖋️ changelog](https://github.com/Engel-Blut/MagicWorld/wiki/changelog)
 
 ***
-
+### **Gameplay**
 ## **⭕ Core Features**
 
 * [⚜️ Attributes](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)
