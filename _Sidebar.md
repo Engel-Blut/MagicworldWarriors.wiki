@@ -1,12 +1,10 @@
-
-***
-## **Wiki**
+## **🗂️ Gettings started**
 
 * [Home](https://github.com/Engel-Blut/MagicWorld/wiki)
 
 ***
 
-## **Core Features**
+## **⭕ Core Features**
 
 * [⚜️ Attributes](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)
 * [📕 Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/Grimoire-and-Mana)
@@ -19,3 +17,7 @@
 * [🛡️ Defense](https://github.com/Engel-Blut/MagicWorld/wiki/Defense)
 * [🧰 Supplementary](https://github.com/Engel-Blut/MagicWorld/wiki/Supplementary)
 * [🍀 Natural](https://github.com/Engel-Blut/MagicWorld/wiki/Natural)
+
+***
+
+##
