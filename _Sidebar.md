@@ -11,7 +11,8 @@
 
 ***
 
-## **Spells**
+## **[📜 Spells](https://github.com/Engel-Blut/MagicWorld/wiki/Spells)**
+
 
 * [✨ Aura](https://github.com/Engel-Blut/MagicWorld/wiki/Aura)
 
