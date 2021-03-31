@@ -7,8 +7,16 @@
 **Core Features**
 
 * [⚜️ Attributes](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)
-* [📕 Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/%5BBasic%5D-%F0%9F%93%95-Grimoire-and-Mana)
+* [📕 Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/Grimoire-and-Mana)
 
 ***
 
 **Spells**
+
+[✨ Aura](https://github.com/Engel-Blut/MagicWorld/wiki/Aura)
+[⚔️ Attack](https://github.com/Engel-Blut/MagicWorld/wiki/Attack)
+[🛡️ Defense](https://github.com/Engel-Blut/MagicWorld/wiki/Defense)
+
+
+
+
