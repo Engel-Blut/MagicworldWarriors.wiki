@@ -1,1 +1,5 @@
-Explicação como usar
+* [✨ Aura](https://github.com/Engel-Blut/MagicWorld/wiki/Aura)
+* [⚔️ Attack](https://github.com/Engel-Blut/MagicWorld/wiki/Attack)
+* [🛡️ Defense](https://github.com/Engel-Blut/MagicWorld/wiki/Defense)
+* [🧰 Supplementary](https://github.com/Engel-Blut/MagicWorld/wiki/Supplementary)
+* [🍀 Natural](https://github.com/Engel-Blut/MagicWorld/wiki/Natural)
