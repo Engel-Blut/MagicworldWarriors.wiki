@@ -7,8 +7,6 @@
 ***
 ### **🎮 Gameplay**
 
-**⭕ Basic**
-
 * [⚜️ Attributes](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)
 * [📕 Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/Grimoire-and-Mana)
 * [📜 Spells](https://github.com/Engel-Blut/MagicWorld/wiki/Spells)
@@ -18,4 +16,3 @@
 
 
 
-**🌈 Magic**
