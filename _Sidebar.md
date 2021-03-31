@@ -13,7 +13,7 @@
 ***
 
 ## **[📜 Spells](https://github.com/Engel-Blut/MagicWorld/wiki/Spells)**
-* [✨ Aura](https://github.com/Engel-Blut/MagicWorld/wiki/Aura)
+* [![ImagemAura](https://i.imgur.com/d1oOyt7.png) Aura](https://github.com/Engel-Blut/MagicWorld/wiki/Aura)
 * [⚔️ Attack](https://github.com/Engel-Blut/MagicWorld/wiki/Attack)
 * [🛡️ Defense](https://github.com/Engel-Blut/MagicWorld/wiki/Defense)
 * [🧰 Supplementary](https://github.com/Engel-Blut/MagicWorld/wiki/Supplementary)
@@ -25,5 +25,4 @@
 * [🧭 World generation and structures](https://github.com/Engel-Blut/MagicWorld/wiki)
 * [![a](https://i.imgur.com/YxYIcJP.png)](https://github.com/Engel-Blut/MagicWorld/wiki)
 * [](https://github.com/Engel-Blut/MagicWorld/wiki)
-![a](https://i.imgur.com/gcemeVp.png)
 ![b](https://i.imgur.com/d1oOyt7.png)
