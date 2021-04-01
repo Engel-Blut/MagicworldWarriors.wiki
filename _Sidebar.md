@@ -3,6 +3,7 @@
 * [🏛️ Home](https://github.com/Engel-Blut/MagicWorld/wiki)
 * [⚙️ Download e configurações](https://github.com/Engel-Blut/MagicWorld/wiki/download-settings)
 * [🖋️ changelog](https://github.com/Engel-Blut/MagicWorld/wiki/changelog)
+* [💡 Ideas](https://github.com/Engel-Blut/MagicWorld/wiki/Ideas)
 
 ***
 
