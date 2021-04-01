@@ -1,1 +1,1 @@
-[ ] Magic biomes
+- [ ] Magic biomes
