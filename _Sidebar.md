@@ -12,7 +12,7 @@
 * [![](https://i.imgur.com/H8CvZxV.png) **Blocks**](https://github.com/Engel-Blut/MagicWorld/wiki/Blocks)
 * [🌎 **WorldGen and structures**](https://github.com/Engel-Blut/MagicWorld/wiki/World-generation-and-structures)
 * [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/Magic)
-  * [📕 Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/Grimoire-and-Mana)
+  * [📕 Grimoire](https://github.com/Engel-Blut/MagicWorld/wiki/Grimoire)
   * [⚜️ Attributes](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)
   * [📜 Spells](https://github.com/Engel-Blut/MagicWorld/wiki/Spells)
   * [👑 Relics](https://github.com/Engel-Blut/MagicWorld/wiki/Relics) 
