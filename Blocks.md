@@ -1,1 +1,1 @@
-Blocking rsrs
+![Magic Altar](https://imgur.com/zWpTyut)
