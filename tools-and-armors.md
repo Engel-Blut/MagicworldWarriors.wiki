@@ -13,7 +13,7 @@
 ![](https://i.imgur.com/yQFYA8C.png) **Stellarium Pickaxe**  
 * Hidden Skill:  Prosperity  
 *  Description: When breaking block depending on the variables you get a "gift" (System under test)  
-*  Skill type:  Passive
+*  Skill type:  P
 
 ![](https://i.imgur.com/Ok9RjhK.png) **Stellarium Axe**  
 * Hidden Skill:  Fire  
