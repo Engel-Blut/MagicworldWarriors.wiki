@@ -1,7 +1,7 @@
-**Magic Crystal Block**  
+![](https://i.imgur.com/ZIlD7dU.png) **Magic Crystal Block**  
 9 compressed magic crystals
 
-**Magic Crystal Ore**  
+![](https://i.imgur.com/991eLTP.png) **Magic Crystal Ore**  
 * Dropped magic crystal
 * Block found in Overworld, min 8, max 32
 
