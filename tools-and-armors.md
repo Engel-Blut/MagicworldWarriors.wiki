@@ -1,3 +1,5 @@
+**If you want to understand or know a recipe [[Click here](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)]**  
+
 # Tools and armors   
 * **Tools and armor have hidden skills.**  
 * **Skills being used spend tool or armor durability, if it is not a passive skill**  
