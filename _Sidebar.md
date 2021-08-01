@@ -3,20 +3,20 @@
 * [🏛️ **Home**](https://github.com/Engel-Blut/MagicWorld/wiki)
 * [⚙️ **Download and Settings**](https://github.com/Engel-Blut/MagicWorld/wiki/download-settings)
 * [🖋️ **Changelog**](https://github.com/Engel-Blut/MagicWorld/wiki/changelog)
-* [💡 **Project**](https://github.com/Engel-Blut/MagicWorld/wiki/Project)
+* [💡 **Project**](https://github.com/Engel-Blut/MagicWorld/wiki/project)
 
 ***
 ### **🎮 Gameplay**
-* [![a](https://i.imgur.com/YxYIcJP.png) **Items**](https://github.com/Engel-Blut/MagicWorld/wiki/Items)
-* [![](https://i.imgur.com/H8CvZxV.png) **Blocks**](https://github.com/Engel-Blut/MagicWorld/wiki/Blocks)
-* [![](https://i.imgur.com/vM18f78.png) **Environment**](https://github.com/Engel-Blut/MagicWorld/wiki/Environment)
+* [![a](https://i.imgur.com/YxYIcJP.png) **Items**](https://github.com/Engel-Blut/MagicWorld/wiki/items)
+* [![](https://i.imgur.com/H8CvZxV.png) **Blocks**](https://github.com/Engel-Blut/MagicWorld/wiki/blocks)
+* [![](https://i.imgur.com/vM18f78.png) **Environment**](https://github.com/Engel-Blut/MagicWorld/wiki/environment)
 * [![](https://i.imgur.com/iDD5yyn.png) **Tools And Armors**](https://github.com/Engel-Blut/MagicWorld/wiki/tools-and-armors)
-* [🌎 **Structures**](https://github.com/Engel-Blut/MagicWorld/wiki/World-generation-and-structures)
-* [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/Magic)
-  * [📕 Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/Grimoire-and-Mana)
-  * [⚜️ Attributes](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)
-  * [📜 Spells](https://github.com/Engel-Blut/MagicWorld/wiki/Spells)
-  * [👑 Relics](https://github.com/Engel-Blut/MagicWorld/wiki/Relics) 
+* [🌎 **Structures**](https://github.com/Engel-Blut/MagicWorld/wiki/world-generation-and-structures)
+* [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)
+  * [📕 Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire-and-mana)
+  * [⚜️ Attributes](https://github.com/Engel-Blut/MagicWorld/wiki/attributes)
+  * [📜 Spells](https://github.com/Engel-Blut/MagicWorld/wiki/spells)
+  * [👑 Relics](https://github.com/Engel-Blut/MagicWorld/wiki/relics) 
 
 
 
