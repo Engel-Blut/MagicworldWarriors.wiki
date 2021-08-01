@@ -19,7 +19,7 @@ Your mana is converted into a shot or creates equipment that gives you defense s
 
 ***
 
-* [🧰 Supplementary](https://github.com/Engel-Blut/MagicWorld/wiki/Supplementary)
+* [🔧 Supplementary](https://github.com/Engel-Blut/MagicWorld/wiki/Supplementary)
 
 Your mana creates an effect on you or it can also create on close friends ensuring support skills, which can be healing for example.
 
