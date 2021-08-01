@@ -1,7 +1,7 @@
 **Aura** magic and a skin over you that depending on your attribute gives you certain advantages
 
 | **Attribute**   | **Aura name**         | **Ability**     | 
-|-----------------|:----------------------|:---------------:|
+|-----------------|-----------------------|-----------------|
 |Earth            |Dust armor             |                 |
 |Water            |Bubble aura            |                 |
 |Wind             |Wave of winds          |                 |
