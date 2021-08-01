@@ -1,14 +1,3 @@
-## Magic World's Mod Item Recipes  
-**Spheres**
-* Empty Sphere  
-![](https://i.imgur.com/sMz0mLN.png)
-* Water Sphere  
-holding an empty sphere in your hand right click on a block of water.
-
-
-
-
-
 ## **Magic World's custom crafting methods**
 * crafts need the item to be in the indicated slot, so I'll show you a table and a print demonstrating what's defined in the table.
 ### slots and colors
