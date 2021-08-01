@@ -1,4 +1,4 @@
-**Every magic Attribute has five spells being them and what they do.**
+**Every [magic](https://github.com/Engel-Blut/MagicWorld/wiki/magic) [attributes](https://github.com/Engel-Blut/MagicWorld/wiki/attributes) has five spells being them and what they do.**
 
 
 * [✨ Aura](https://github.com/Engel-Blut/MagicWorld/wiki/Aura)
