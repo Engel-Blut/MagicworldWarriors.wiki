@@ -1,18 +1,18 @@
 | **Attribute**   | **Supplementary Name**  | **Special ability**                                                      
 |-----------------|-------------------------|----------------------------------------------------|
-|Earth            |Sandstorm                ||
-|Water            |Bubble bath              ||
-|Wind             |Wind prison              ||
-|Fire             |Fire Prison              ||
-|Lightning        |Lightning whip           ||
-|Explosion        |Explosion eardrums       ||
-|Ice              |Ice regeneration         ||
-|Plant            |Photosynthesis           ||
-|Light            |Healing light            ||
-|Darkness         |Soldier of darkness      ||
-|Permeation       |Invisible companion      ||
-|Beast            |Cheetah loading          ||
-|Minerals         |Flight of minerals       ||
-|Time             |Acceleration of time     ||
+|Earth            |Sandstorm                |Sandstorm around hit player                |
+|Water            |Bubble bath              |Regenerates the life of those who are hit|
+|Wind             |Wind prison              |Strong winds hold whoever was hit|
+|Fire             |Fire Prison              |Chains of fire arrest whoever was hit|
+|Lightning        |Lightning whip           |Can use the whip as a grappling hook|
+|Explosion        |Explosion eardrums       |Explodes the person's eardrums and leaves them dizzy|
+|Ice              |Ice regeneration         |Ice closes and heals your wounds|
+|Plant            |Photosynthesis           |Heal your life, a lot or a little, depending on whether it's day or night|
+|Light            |Healing light            |Light particles heal wounds|
+|Darkness         |Soldier of darkness      |Depending on the light level, it heals a lot or a little|
+|Permeation       |Invisible companion      |Can make a companion invisible|
+|Beast            |Cheetah loading          |User gains great speed|
+|Minerals         |Flight of minerals       |Fly using mineral dust|
+|Time             |Acceleration of time     |Accelerates body regeneration|
 
 
