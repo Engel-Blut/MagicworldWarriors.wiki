@@ -29,5 +29,8 @@ Your mana creates an effect on you or it can also create on close friends ensuri
 
 Natural spells use their natural mana they have collected to guarantee you attacks, defenses or supports of gigantic levels.
 
+***
 
+**Note:**
+* I'm planning to put animations sorry if this takes a while
 
