@@ -16,26 +16,24 @@ Magic attributes can be offensive, defensive or support.
 
 | **Icon** | **Attribute** | **Type**   | **Class** |
 |----------|---------------|------------|-----------|
-|![](https://i.imgur.com/gqTVMyg.png)|Earth          |Elemental   |Defensive  |
-|![](https://i.imgur.com/gqTVMyg.png)|Water          |Elemental   |Defensive  |
-|![](https://i.imgur.com/gqTVMyg.png)|Wind           |Elemental   |Ofensive   |
-|![](https://i.imgur.com/gqTVMyg.png)|Fire           |Elemental   |Ofensive   |
-|![](https://i.imgur.com/gqTVMyg.png)|Lightning      |Combination |Ofensive   |
-|![](https://i.imgur.com/gqTVMyg.png)|Explosion      |Combination |Ofensive   |
-|![](https://i.imgur.com/gqTVMyg.png)|Ice            |Combination |Defensive  |
-|![](https://i.imgur.com/gqTVMyg.png)|Plant          |Combination |Defensive  |
-|![](https://i.imgur.com/gqTVMyg.png)|Light          |Irregular   |Ofensive   |
-|![](https://i.imgur.com/gqTVMyg.png)|Darkness       |Irregular   |Defensive  |
-|![](https://i.imgur.com/gqTVMyg.png)|Permeation     |Irregular   |Support    |
-|![](https://i.imgur.com/gqTVMyg.png)|Beast          |Irregular   |Ofensive   |
+|![](https://i.imgur.com/qQEYEMr.png)|Earth          |Elemental   |Defensive  |
+|![](https://i.imgur.com/eanaAep.png)|Water          |Elemental   |Defensive  |
+|![](https://i.imgur.com/MH9QPzu.png)|Wind           |Elemental   |Ofensive   |
+|![](https://i.imgur.com/YaJJyS2.png)|Fire           |Elemental   |Ofensive   |
+|![](https://i.imgur.com/IElj9Bb.png)|Lightning      |Combination |Ofensive   |
+|![](https://i.imgur.com/DuGi0xo.png)|Explosion      |Combination |Ofensive   |
+|![](https://i.imgur.com/WU3YNtm.png)|Ice            |Combination |Defensive  |
+|![](https://i.imgur.com/TWXMNP6.png)|Plant          |Combination |Defensive  |
+|![](https://i.imgur.com/OLWYa0l.png)|Light          |Irregular   |Ofensive   |
+|![](https://i.imgur.com/SAyU7pU.png)|Darkness       |Irregular   |Defensive  |
+|![](https://i.imgur.com/kUCLxRp.png)|Permeation     |Irregular   |Support    |
+|![](https://i.imgur.com/Pahc2Us.png)|Beast          |Irregular   |Ofensive   |
 |![](https://i.imgur.com/gqTVMyg.png)|Minerals       |Irregular   |Defensive  |
-|![](https://i.imgur.com/gqTVMyg.png)|Time           |Irregular   |Support    |
+|![](https://i.imgur.com/NLWHlVX.png)|Time           |Irregular   |Support    |
+|![](https://i.imgur.com/VdRmyEI.png)|Sound           |Irregular   |Support    |
+|![](https://i.imgur.com/YXC9i6C.png)|Life           |Irregular   |Support    |
+|![](https://i.imgur.com/Xe68knt.png)|Space           |Irregular   |Support    |
+|![](https://i.imgur.com/kp4oe2F.png)|Sealing           |Irregular   |Support    |
 
-> **Being planned for future updates**
-* Sound
-* Life
-* Gravity
-* Sealing
-* Space
 
 
