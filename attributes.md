@@ -15,21 +15,21 @@ Magic attributes can be offensive, defensive or support.
 ***
 
 | **Icon** | **Attribute** | **Type**   | **Class** |
-||---------------|------------|-----------|
-||Earth          |Elemental   |Defensive  |
-||Water          |Elemental   |Defensive  |
-||Wind           |Elemental   |Ofensive   |
-||Fire           |Elemental   |Ofensive   |
-||Lightning      |Combination |Ofensive   |
-||Explosion      |Combination |Ofensive   |
-||Ice            |Combination |Defensive  |
-||Plant          |Combination |Defensive  |
-||Light          |Irregular   |Ofensive   |
-||Darkness       |Irregular   |Defensive  |
-||Permeation     |Irregular   |Support    |
-||Beast          |Irregular   |Ofensive   |
-||Minerals       |Irregular   |Defensive  |
-||Time           |Irregular   |Support    |
+|----------|---------------|------------|-----------|
+|![](https://i.imgur.com/gqTVMyg.png)|Earth          |Elemental   |Defensive  |
+|![](https://i.imgur.com/gqTVMyg.png)|Water          |Elemental   |Defensive  |
+|![](https://i.imgur.com/gqTVMyg.png)|Wind           |Elemental   |Ofensive   |
+|![](https://i.imgur.com/gqTVMyg.png)|Fire           |Elemental   |Ofensive   |
+|![](https://i.imgur.com/gqTVMyg.png)|Lightning      |Combination |Ofensive   |
+|![](https://i.imgur.com/gqTVMyg.png)|Explosion      |Combination |Ofensive   |
+|![](https://i.imgur.com/gqTVMyg.png)|Ice            |Combination |Defensive  |
+|![](https://i.imgur.com/gqTVMyg.png)|Plant          |Combination |Defensive  |
+|![](https://i.imgur.com/gqTVMyg.png)|Light          |Irregular   |Ofensive   |
+|![](https://i.imgur.com/gqTVMyg.png)|Darkness       |Irregular   |Defensive  |
+|![](https://i.imgur.com/gqTVMyg.png)|Permeation     |Irregular   |Support    |
+|![](https://i.imgur.com/gqTVMyg.png)|Beast          |Irregular   |Ofensive   |
+|![](https://i.imgur.com/gqTVMyg.png)|Minerals       |Irregular   |Defensive  |
+|![](https://i.imgur.com/gqTVMyg.png)|Time           |Irregular   |Support    |
 
 > **Being planned for future updates**
 * Sound
