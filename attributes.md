@@ -14,22 +14,22 @@ Magic attributes can be offensive, defensive or support.
 
 ***
 
-| **Attribute** | **Type**   | **Class** |
-|---------------|------------|-----------|
-|Earth          |Elemental   |Defensive  |
-|Water          |Elemental   |Defensive  |
-|Wind           |Elemental   |Ofensive   |
-|Fire           |Elemental   |Ofensive   |
-|Lightning      |Combination |Ofensive   |
-|Explosion      |Combination |Ofensive   |
-|Ice            |Combination |Defensive  |
-|Plant          |Combination |Defensive  |
-|Light          |Irregular   |Ofensive   |
-|Darkness       |Irregular   |Defensive  |
-|Permeation     |Irregular   |Support    |
-|Beast          |Irregular   |Ofensive   |
-|Minerals       |Irregular   |Defensive  |
-|Time           |Irregular   |Support    |
+| **Icon** | **Attribute** | **Type**   | **Class** |
+||---------------|------------|-----------|
+||Earth          |Elemental   |Defensive  |
+||Water          |Elemental   |Defensive  |
+||Wind           |Elemental   |Ofensive   |
+||Fire           |Elemental   |Ofensive   |
+||Lightning      |Combination |Ofensive   |
+||Explosion      |Combination |Ofensive   |
+||Ice            |Combination |Defensive  |
+||Plant          |Combination |Defensive  |
+||Light          |Irregular   |Ofensive   |
+||Darkness       |Irregular   |Defensive  |
+||Permeation     |Irregular   |Support    |
+||Beast          |Irregular   |Ofensive   |
+||Minerals       |Irregular   |Defensive  |
+||Time           |Irregular   |Support    |
 
 > **Being planned for future updates**
 * Sound
@@ -37,3 +37,5 @@ Magic attributes can be offensive, defensive or support.
 * Gravity
 * Sealing
 * Space
+
+
