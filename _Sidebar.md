@@ -14,6 +14,7 @@
 * [![](https://i.imgur.com/vM18f78.png) **Environment**](https://github.com/Engel-Blut/MagicWorld/wiki/environment)
 * [![](https://i.imgur.com/iDD5yyn.png) **Tools And Armors**](https://github.com/Engel-Blut/MagicWorld/wiki/tools-and-armors)
 * [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)
+  * [⚜️ **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)
   * [📕 Grimoire and Mana](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire-and-mana)
   * [📜 Spells](https://github.com/Engel-Blut/MagicWorld/wiki/spells)
   * [👑 Relics](https://github.com/Engel-Blut/MagicWorld/wiki/relics) 
