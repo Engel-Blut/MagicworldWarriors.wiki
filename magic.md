@@ -1,4 +1,6 @@
-Ancient magic creatures created the first grimorios and teaching their knowledge about magic for humans, about mana, magic attributes and [spells](https://github.com/Engel-Blut/MagicWorld/wiki/spells)  
+Ancient magicians created the first grimorians and taught about magic knowledge for human beings.
+The magic world is constantly discovering new things.
+
 
 # Mana
 For every living creature contains mana and if a human is linked to a magic attribute, she can convert this mana she has in a spell.  
