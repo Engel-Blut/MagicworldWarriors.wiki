@@ -1,19 +1,19 @@
 # Attributes
 Magic attributes can be divided into four types and may be: elemental, combination, derivative or irregular
 ### **Types of attributes**
-**Elemental:**
+🍀 **Elemental:**
 All the attributes of this type are closest to nature.
 Spells of the "natural" type attributes of the elemental type are the strongest
 
-**Combination:**
+🔗 **Combination:**
 Combination type attributes are attributes that you have influence two types of elemental type attributes.  
 Because they are the junction of two attributes of the elemental type at the attribute class may be a term between two types of class.  
 
-**Derivative:**
+🔱 **Derivative:**
 Derivative attributes, are variants of an attribute  
 *  Example: "Minerals" attribute and derived from the "Earth" attribute  
 
-**Irregular:**
+🔍 **Irregular:**
 Attributes of the irregular type, are attributes that are not derived or combining a specific elemental attribute or is not yet aware of their source to become and uncertain.  
 
 
