@@ -1,20 +1,15 @@
 # Attributes
 Magic attributes can be divided into four types and may be: elemental, combination, derivative or irregular
 ### **Types of attributes**
-🍀 **Elemental:**
-All the attributes of this type are closest to nature.
-Spells of the "natural" type attributes of the elemental type are the strongest
+| **Name** | **Description** | **Curiosities** |
+|-----|-----|-----|
+|![](https://i.imgur.com/VbWwHKc.png) **Elemental:** | All the attributes of this type are closest to nature. |Spells of the "natural" type attributes of the elemental type are the strongest |
+|![](https://i.imgur.com/sSRDdMF.png) **Combination:** | Even though it is a combination of two different attributes, it can have a different class. | Because they are the junction of two attributes of the elemental type at the attribute class may be a term between two types of class. |  
+|![](https://i.imgur.com/GsdhcpE.png) **Derivative:** | Derivative attributes, are variants of an attribute  | **Example:** "Minerals" attribute and derived from the "Earth" attribute |
+|![](https://i.imgur.com/d2voEoL.png) **Irregular:** | Attributes of the irregular type, are attributes that are not derived or combining a specific elemental attribute or is not yet aware of their source to become and uncertain.  |
 
-🔗 **Combination:**
-Combination type attributes are attributes that you have influence two types of elemental type attributes.  
-Because they are the junction of two attributes of the elemental type at the attribute class may be a term between two types of class.  
 
-🔱 **Derivative:**
-Derivative attributes, are variants of an attribute  
-*  Example: "Minerals" attribute and derived from the "Earth" attribute  
 
-🔍 **Irregular:**
-Attributes of the irregular type, are attributes that are not derived or combining a specific elemental attribute or is not yet aware of their source to become and uncertain.  
 
 
 ### **Types of attribute class**
@@ -22,10 +17,13 @@ Magic attributes besides division in four types, defining or not their origin al
 
 Every attribute has several types of spell a class so defines the probable area that attribute and better.
 
-Due to its origin an attribute can be a middle ground between two classes.  
-* Ofensive
-* Defensive
-* Support  
+Due to its origin an attribute can be a middle ground between two classes. 
+ 
+| **Icon** | **Class** |  
+|----------|-----------|
+|![](https://i.imgur.com/K8QMe80.png) |Ofensive   |  
+|![](https://i.imgur.com/WTxr4S3.png) |Defensive  |  
+|![](https://i.imgur.com/nilPzOa.png) |Supplementary    |  
 
 
 
