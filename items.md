@@ -1,35 +1,53 @@
-**This page will have several tables to be able to separate the items in a way that leaves them organized.**
+**This page will have several tables to be able to separate the items in a way that leaves them organized.**  
 
+**[ ! ] Some recipes need to be made using the MagicWorld mod crafting methods, for information on [click here](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)**
 
 ### **Random Items**
-| **Name** | **Texture** | **Recipe** |
-|----------|-------------|------------|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+| **Texture**                         | **Name**             | **Crafting method** | **Conditions** | **Recipe** |
+|:-----------------------------------:|----------------------|---------------------|----------------|------------|
+||||
+||||
+||||
+||||
+||||
+||||
+||||
 
 ### **Stellarium Items**
-| **Name** | **Texture** | **Recipe** |
-|----------|-------------|------------|
-|Stellarium ingot||
-|Stellarium Helmet||
-|Stellarium Chestplate||
-|Stellarium Leggings||
-|Stellarium Boots||
-|Stellarium Sword||
-|Stellarium Pickaxe||
-|Stellarium Axe||
-|Stellarium Shovel||
-|Stellarium Hoe||
-|Stellarium ||
-|Stellarium ||
+**For more information about armatures and tools [click here](https://github.com/Engel-Blut/MagicWorld/wiki/tools-and-armors)**  
+**Note:**All world altar crafts that are in the overworld or the end, the altar needs to see the sky
+| **Texture**                         | **Name**             | **Crafting method** | **Conditions** | **Recipe** |
+|:-----------------------------------:|----------------------|---------------------|----------------|------------|
+|![](https://i.imgur.com/qYN2epQ.png) |Stellarium ingot      |World Altar          |The end         |wait|
+|![](https://i.imgur.com/U048yNZ.png) |Stellarium Helmet     |World Altar          |The end         |wait|
+|![](https://i.imgur.com/AG818Ev.png) |Stellarium Chestplate |World Altar          |The end         |wait|
+|![](https://i.imgur.com/IKsWylw.png) |Stellarium Leggings   |World Altar          |The end         |wait|
+|![](https://i.imgur.com/8f7A8Nu.png) |Stellarium Boots      |World Altar          |The end         |wait|
+|![](https://i.imgur.com/F0zC600.png) |Stellarium Sword      |World Altar          |The end         |wait|
+|![](https://i.imgur.com/xl992h4.png) |Stellarium Pickaxe    |World Altar          |The end         |wait|
+|![](https://i.imgur.com/5mWVZY1.png) |Stellarium Axe        |World Altar          |The end         |wait|
+|![](https://i.imgur.com/ydEoupR.png) |Stellarium Shovel     |World Altar          |The end         |wait|
+|![](https://i.imgur.com/oLOpz1o.png) |Stellarium Hoe        |World Altar          |The end         |wait|
 
+### **Stones**
+**Note:** Elemental Refinery Must have lava below for it to function.  
 
-
+| **Texture**                         | **Name**        | **Crafting method** | **Catalyst**    | **Specific material** |
+|:-----------------------------------:|-----------------|---------------------|-----------------|-----------------------|
+|![](https://i.imgur.com/BOKzg3D.png) |Earth Stone      |Elemental refinery   |Grass block      |2xEarth|
+|![](https://i.imgur.com/s3RlUlL.png) |Water Stone      |Elemental refinery   |prismarine shard |2xWater|
+|![](https://i.imgur.com/zGTCB7S.png) |Wind Stone       |Elemental refinery   |Phantom membrane |2xWind|
+|![](https://i.imgur.com/zrXr5We.png) |Fire Stone       |Elemental refinery   |Flint and steel  |2xFire|
+|![](https://i.imgur.com/N77Dvbl.png) |Lightning Stone  |Elemental refinery   |                 |1xFire - 1xWind  |
+|![](https://i.imgur.com/nsLVMWm.png) |Explosion Stone  |Elemental refinery   |                 |1xFire - 1xEarth |
+|![](https://i.imgur.com/W7QfwdE.png) |Ice Stone        |Elemental refinery   |                 |1xWater- 1xWind  |
+|![](https://i.imgur.com/Wf2hQz9.png) |Plant Stone      |Elemental refinery   |                 |1xWater- 1xEarth |
+|![](https://i.imgur.com/wmOWffM.png) |Light Stone      |Elemental refinery   |                 |2xLight|
+|![](https://i.imgur.com/h4yA4me.png) |Darkness Stone   |Elemental refinery   |                 |2xDarness|
+|![](https://i.imgur.com/W6RQ2Jf.png) |Permeation Stone |Elemental refinery   |                 ||
+|![](https://i.imgur.com/LxGIX7O.png) |Beast Stone      |Elemental refinery   |                 ||
+|![](https://i.imgur.com/D4iu6df.png) |Minerals Stone   |Elemental refinery   |                 ||
+|![](https://i.imgur.com/CeV9js8.png) |Time Stone       |Elemental refinery   |                 ||
 
 
 
