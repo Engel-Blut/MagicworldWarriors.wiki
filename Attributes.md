@@ -4,7 +4,7 @@ Magic attributes can be divided into four types and may be: elemental, combinati
 | **Name** | **Description** | **Curiosities** |
 |-----|-----|-----|
 |![](https://i.imgur.com/VbWwHKc.png) **Elemental:** | All the attributes of this type are closest to nature. |Spells of the "natural" type attributes of the elemental type are the strongest |
-|![](https://i.imgur.com/sSRDdMF.png) **Combination:** | Even though it is a combination of two different attributes, it can have a different class. | Because they are the junction of two attributes of the elemental type at the attribute class may be a term between two types of class. |  
+|![](https://i.imgur.com/sSRDdMF.png) **Combination:** | Are formed from the combination of two attributes, usually attributes of the elemental type. | the attribute class may be different from the ones that originate it. |  
 |![](https://i.imgur.com/GsdhcpE.png) **Derivative:** | Derivative attributes, are variants of an attribute  | **Example:** "Minerals" attribute and derived from the "Earth" attribute |
 |![](https://i.imgur.com/d2voEoL.png) **Irregular:** | Attributes of the irregular type, are attributes that are not derived or combining a specific elemental attribute or is not yet aware of their source to become and uncertain.  |
 
