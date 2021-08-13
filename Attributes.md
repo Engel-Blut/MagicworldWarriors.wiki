@@ -3,10 +3,10 @@ Magic attributes can be divided into four types and may be: elemental, combinati
 ### **Types of attributes**
 | **Name** | **Description** | **Curiosities** |
 |-----|-----|-----|
-|![](https://i.imgur.com/VbWwHKc.png) **Elemental:** | All the attributes of this type are closest to nature. |Spells of the "natural" type attributes of the elemental type are the strongest |
-|![](https://i.imgur.com/sSRDdMF.png) **Combination:** | Are formed from the combination of two attributes, usually attributes of the elemental type. | the attribute class may be different from the ones that originate it. |  
-|![](https://i.imgur.com/GsdhcpE.png) **Derivative:** | Derivative attributes, are variants of an attribute  | **Example:** "Minerals" attribute and derived from the "Earth" attribute |
-|![](https://i.imgur.com/d2voEoL.png) **Irregular:** | Attributes of the irregular type, are attributes that are not derived or combining a specific elemental attribute or is not yet aware of their source to become and uncertain.  |
+|![](https://i.imgur.com/VbWwHKc.png) **Elemental:** |All the attributes of this type are closest to nature. |Elemental type attributes have an advantage when using "natural" type spells |
+|![](https://i.imgur.com/sSRDdMF.png) **Combination:** |Are formed from the combination of two attributes, usually attributes of the elemental type. | The attribute class may be different from the one that originated it. |  
+|![](https://i.imgur.com/GsdhcpE.png) **Derivative:** |Derivative attributes, are variants of an attribute  |The minerals attribute is derived from the earth attribute for example |
+|![](https://i.imgur.com/d2voEoL.png) **Irregular:** |Attributes of the irregular type, are attributes that are not derived or combining a specific elemental attribute or is not yet aware of their source to become and uncertain. |They are attributes with unpredictable spells. |
 
 
 
@@ -15,7 +15,7 @@ Magic attributes can be divided into four types and may be: elemental, combinati
 ### **Types of attribute class**
 Magic attributes besides division in four types, defining or not their origin also has a division into three possible classes  
 
-Every attribute has several types of spell a class so defines the probable area that attribute and better.
+Each attribute has multiple spell types of a class, so defining the class defines the likely area of that attribute and better.
 
 Due to its origin an attribute can be a middle ground between two classes. 
  
