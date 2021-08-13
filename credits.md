@@ -1,3 +1,4 @@
-**This page is to give due credit to people who helped me or image creators I used.**
+**Page to give credit to people or image creators who helped me create the mod.**  
 
-* Attributes icon on [attributes](https://github.com/Engel-Blut/MagicWorld/wiki/attributes) page --> [Click here](https://game-icons.net/)
+* **CavaleiroAlado** -> Thanks for helping me to develop ideas for the mod and also in creating an informative enough wiki.  
+* icons on [attributes](https://github.com/Engel-Blut/MagicWorld/wiki/attributes) page --> [Click here](https://game-icons.net/)
