@@ -10,12 +10,12 @@
 ![](https://i.imgur.com/jxy57n2.png) **Stellarium Sword**  
 * Hidden Skill: Float  
 *  Description: Enemy that takes damage starts to float for 5 seconds  
-*  Skill type:  Consumer
+*  Skill type:  Consumer  
 
 ![](https://i.imgur.com/yQFYA8C.png) **Stellarium Pickaxe**  
-* Hidden Skill:  Prosperity  
-*  Description: When breaking block depending on the variables you get a "gift" (System under test)  
-*  Skill type:  P
+* Hidden Skill:  Explosion  
+*  Description: right-clicking an explosion occurs   
+*  Skill type:  Consumer  
 
 ![](https://i.imgur.com/Ok9RjhK.png) **Stellarium Axe**  
 * Hidden Skill:  Fire  
