@@ -10,7 +10,7 @@
 * Magician Pink Skin [Link](https://pt.namemc.com/skin/c94418ac3bb45816)
 * Magician Purple Skin [Link](https://pt.namemc.com/skin/a9769e267c387a72)
 * Magician Blue Skin [Link](https://pt.namemc.com/skin/10a33dcab4a82aff)
-* Magician  Skin [Link]()
+* Magician Green Skin [Link](https://minecraft.novaskin.me/skin/5106114752/earth-magic)
 * Magician  Skin [Link]()
 * Magician  Skin [Link]()
 
