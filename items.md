@@ -71,7 +71,7 @@
 ### **Plants**
 | **Texture**                         | **Name**                    | **how to find** |
 |:-----------------------------------:|-----------------------------|---------------------|
-|![](https://i.imgur.com/s5xTyTv.png) |Magic rose                   |Found in the Overworld without a determined biome to appear, but right-clicking on a Rose Bush turns into a Magic Rose Bush |
+|![](https://i.imgur.com/s5xTyTv.png) |Magic rose                   |Found in the Overworld without a determined biome to appear, but right-clicking on a Rose Bush turns into a Magic Rose Bush using a heart of your life |
 |![](https://i.imgur.com/yK4j9Se.png) |Golden trumpet tree sappling |                     |
 
 ### **Foods**
