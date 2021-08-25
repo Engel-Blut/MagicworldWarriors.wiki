@@ -8,4 +8,3 @@ Mod in constant development, if you find an error report and if you have an idea
 
 
 
-![https://github.com/Engel-Blut/MagicWorld/wiki/items](https://i.imgur.com/0Y2mdgY.png)
