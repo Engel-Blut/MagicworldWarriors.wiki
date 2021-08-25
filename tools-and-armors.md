@@ -1,5 +1,5 @@
-**If you want to understand or know a recipe [[Click here](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)]**  
-**Stellarium Items Recipes** [Click here](https://github.com/Engel-Blut/MagicWorld/wiki/items#stellarium-items)
+* **If you want to understand or know a recipe [[Click here](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)]**  
+* **Stellarium Items Recipes [[Click here](https://github.com/Engel-Blut/MagicWorld/wiki/items#stellarium-items)]**
 
 # Tools and armors   
 * **Tools and armor have hidden skills.**  
