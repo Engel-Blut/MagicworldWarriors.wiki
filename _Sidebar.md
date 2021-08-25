@@ -1,6 +1,5 @@
-<p align="center">
-  <a href="http://google.com.br/" rel="some text">![Foo](https://i.imgur.com/0Y2mdgY.png)</a>
-</p>
+[![name](https://i.imgur.com/0Y2mdgY.png)](https://gist.github.com/rxaviers/7360908)
+
 ### **🗂️ Information**
 
 [🏛️ **Home**](https://github.com/Engel-Blut/MagicWorld/wiki)  
