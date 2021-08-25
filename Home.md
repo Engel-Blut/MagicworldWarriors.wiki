@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="460" height="300" src="https://i.imgur.com/0Y2mdgY.png">
+  <img width="460" height="300" src="blob:https://imgur.com/aef6aa28-90a9-4995-8ad4-0485e01dff30">
 </p>
 
                                              Welcome to the MagicWorld mod wiki
