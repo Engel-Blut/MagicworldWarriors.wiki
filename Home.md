@@ -1,3 +1,6 @@
+<p align="center">
+  <img width="460" height="300" src="https://i.imgur.com/0Y2mdgY.png">
+</p>
 ![image](https://i.imgur.com/0Y2mdgY.png)
 
                                              Welcome to the MagicWorld mod wiki
