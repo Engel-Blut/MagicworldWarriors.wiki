@@ -1,7 +1,7 @@
 [![name](https://i.imgur.com/0Y2mdgY.png)](https://github.com/Engel-Blut/MagicWorld/wiki)  
 
 [⚙️ **Download and Settings**](https://github.com/Engel-Blut/MagicWorld/wiki/download-settings)  
-[🖋️ **Changelog**](https://github.com/Engel-Blut/MagicWorld/wiki/changelog)  
+[📖 **Changelog**](https://github.com/Engel-Blut/MagicWorld/wiki/changelog)  
 [📌 **Project**](https://github.com/Engel-Blut/MagicWorld/wiki/project)  
 [🏅 **Credits**](https://github.com/Engel-Blut/MagicWorld/wiki/credits)  
 
@@ -13,10 +13,10 @@
 [![](https://i.imgur.com/vM18f78.png) **Environment**](https://github.com/Engel-Blut/MagicWorld/wiki/environment)  
 [![](https://i.imgur.com/iDD5yyn.png) **Tools And Armors**](https://github.com/Engel-Blut/MagicWorld/wiki/tools-and-armors)  
 [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)  
-* [⚜️ **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
-* [📕 **Grimoire**](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire)  
-* [📜 **Spells**](https://github.com/Engel-Blut/MagicWorld/wiki/spells)  
-* [👑 **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)   
+*  [⚜️ **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
+*  [📕 **Grimoire**](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire)  
+*  [📜 **Spells**](https://github.com/Engel-Blut/MagicWorld/wiki/spells)  
+*  [👑 **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)   
 [🌎 **Structures**](https://github.com/Engel-Blut/MagicWorld/wiki/world-generation-and-structures)  
 
 
