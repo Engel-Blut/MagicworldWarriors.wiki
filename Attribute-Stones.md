@@ -1,4 +1,6 @@
-### **Stones**
+**[ ! ] Some recipes need to be made using the MagicWorld mod crafting methods, for information on [click here](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)**
+
+### **Attribute Stone Recipes**
 **Note:** Elemental Refinery Must have lava below for it to function.  
 
 | **Texture**                         | **Name**        | **Crafting method** | **Catalyst**    | **Specific material** |
