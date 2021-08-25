@@ -1,11 +1,8 @@
-[![name](https://i.imgur.com/0Y2mdgY.png)](https://gist.github.com/rxaviers/7360908)
+[![name](https://i.imgur.com/0Y2mdgY.png)](https://github.com/Engel-Blut/MagicWorld/wiki)  
 
-### **🗂️ Information**
-
-[🏛️ **Home**](https://github.com/Engel-Blut/MagicWorld/wiki)  
 [⚙️ **Download and Settings**](https://github.com/Engel-Blut/MagicWorld/wiki/download-settings)  
 [🖋️ **Changelog**](https://github.com/Engel-Blut/MagicWorld/wiki/changelog)  
-[💡 **Project**](https://github.com/Engel-Blut/MagicWorld/wiki/project)  
+[📌 **Project**](https://github.com/Engel-Blut/MagicWorld/wiki/project)  
 [🏅 **Credits**](https://github.com/Engel-Blut/MagicWorld/wiki/credits)  
 
 ***
