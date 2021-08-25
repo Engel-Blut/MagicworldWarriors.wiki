@@ -1,3 +1,7 @@
+<p align="center">
+  [<img src="https://i.imgur.com/0Y2mdgY.png">](http://google.com.br/)
+
+</p>
 ### **🗂️ Information**
 
 [🏛️ **Home**](https://github.com/Engel-Blut/MagicWorld/wiki)  
