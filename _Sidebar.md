@@ -1,6 +1,5 @@
 <p align="center">
-  [<img src="https://i.imgur.com/0Y2mdgY.png">](http://google.com.br/)
-
+  <a href="http://google.com.br/" rel="some text">![Foo](https://i.imgur.com/0Y2mdgY.png)</a>
 </p>
 ### **🗂️ Information**
 
