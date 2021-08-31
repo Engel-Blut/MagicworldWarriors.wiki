@@ -8,7 +8,7 @@ Use your **Attack** magic to target someone or a mob if you hit the effect of yo
 | |Fire             |Fire ball           |10          |Catch fire                    |
 | |Lightning        |Thunder             |10          |Three thunders                |
 | |Explosion        |Big explosion       |0           |Level 6 explosion             |
-| |Ice              |Ice Funeral         |10          |Frozen (slow and weak)        |
+|![](https://i.imgur.com/2Dob29n.png) |Ice              |Ice Funeral         |10          |Frozen (slow and weak)        |
 | |Plant            |Poisonous Thorn     |8           |Poison                        |
 | |Light            |Punishment of Light |15          |Distressed (nausea)           |
 | |Darkness         |Wound of Darkness   |10          |Decay (blindness and wither)  |
