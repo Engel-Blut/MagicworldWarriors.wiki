@@ -4,7 +4,7 @@ Use your **Attack** magic to target someone or a mob if you hit the effect of yo
 |----------|-----------------|--------------------|:----------:|------------------------------|
 | |Earth            |Stone arrow         |15          |                              |
 | |Water            |Water bullets       |15          |                              |
-| |Wind             |Air cannon          |15          |                              |
+| |Wind             |wind cut          |15          |                              |
 | |Fire             |Fire ball           |10          |Catch fire                    |
 | |Lightning        |Thunder             |10          |Three thunders                |
 | |Explosion        |Big explosion       |0           |Level 6 explosion             |
