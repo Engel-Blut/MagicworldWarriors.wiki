@@ -14,7 +14,7 @@ Use your **Attack** magic to target someone or a mob if you hit the effect of yo
 |![](https://i.imgur.com/ik7WFZi.png) |Wind             |Gust of wind       |Short-Long |Levitates the creature hit|
 |![](https://i.imgur.com/mSYk8kg.png) |Fire             |Blazing            |Around     |around the person is hot at extreme levels, thus burning people around|
 |![](https://i.imgur.com/FPjwrKD.png) |Lightning        |Electric mimicry   |Physical   |person's body mimics electricity, it's hard to affect it
-| |Explosion        |Supernova          |Physical   |Mega Blast where the user is in 5 seconds|
+|![](https://i.imgur.com/k6tavbY.png) |Explosion        |Supernova          |Physical   |Mega Blast where the user is in 5 seconds|
 |![](https://i.imgur.com/14DHmbo.png) |Ice              |Ice wall           |Short-Long |Ice barrier around the affected person|
 | |Plant            |Prickly vine       |Short-Long |vines hold the hit|
 | |Light            |Light of salvation |Short-Long |makes the senses of sight and direction of people near the place messy|
