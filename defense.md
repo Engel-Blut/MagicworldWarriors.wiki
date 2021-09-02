@@ -17,7 +17,7 @@ Use your **Attack** magic to target someone or a mob if you hit the effect of yo
 |![](https://i.imgur.com/doFTxFx.png) |Explosion        |Supernova          |Physical   |Mega Blast where the user is in 5 seconds|
 |![](https://i.imgur.com/sua1BrZ.png) |Ice              |Ice wall           |Short-Long |Ice barrier around the affected person|
 |![](https://i.imgur.com/YYzga5a.png) |Plant            |Prickly vine       |Short-Long |vines hold the hit|
-|![](https://i.imgur.com/OlQg6ll.png) |Light            |Light of salvation |Short-Long |makes the senses of sight and direction of people near the place messy|
+|![](https://i.imgur.com/gOIfIuo.png) |Light            |Light of salvation |Short-Long |makes the senses of sight and direction of people near the place messy|
 |![](https://i.imgur.com/cQ5utKF.png) |Darkness         |Shadow teleport    |Short-Long |Teleports the user, if the light is equal to or less than 10 blinds whoever is nearby|
 |![](https://i.imgur.com/iStTWsR.png) |Permeation       |Malfunction        |Short-Long |Person is weak and has difficulty concentrating|
 |![](https://i.imgur.com/YBoT83p.png) |Beast            |Rhino defense      |Physical   |Person gains enormous resistance|
