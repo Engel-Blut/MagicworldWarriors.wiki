@@ -39,22 +39,22 @@ Due to its origin an attribute can be a middle ground between two classes.
 ### **Attributes Table**
 | **Icon** | **Attribute** | **Type**   | **Class** |
 |----------|---------------|------------|-----------|
-|![](https://i.imgur.com/qQEYEMr.png)|Earth          |Elemental   |Defensive  |
-|![](https://i.imgur.com/eanaAep.png)|Water          |Elemental   |Defensive  |
-|![](https://i.imgur.com/MH9QPzu.png)|Wind           |Elemental   |Ofensive   |
-|![](https://i.imgur.com/YaJJyS2.png)|Fire           |Elemental   |Ofensive   |
-|![](https://i.imgur.com/IElj9Bb.png)|Lightning      |Combination |Ofensive   |
-|![](https://i.imgur.com/DuGi0xo.png)|Explosion      |Combination |Ofensive   |
-|![](https://i.imgur.com/WU3YNtm.png)|Ice            |Combination |Defensive  |
-|![](https://i.imgur.com/TWXMNP6.png)|Plant          |Combination |Defensive  |
-|![](https://i.imgur.com/OLWYa0l.png)|Light          |Irregular   |Ofensive   |
-|![](https://i.imgur.com/SAyU7pU.png)|Darkness       |Irregular   |Defensive  |
-|![](https://i.imgur.com/kUCLxRp.png)|Permeation     |Irregular   |Support    |
-|![](https://i.imgur.com/Pahc2Us.png)|Beast          |Irregular   |Ofensive   |
-|![](https://i.imgur.com/gqTVMyg.png)|Minerals       |Derivative  |Defensive  |
-|![](https://i.imgur.com/NLWHlVX.png)|Time           |Irregular   |Support    |
-|![](https://i.imgur.com/VdRmyEI.png)|Sound          |Derivative  |Support    |
-|![](https://i.imgur.com/YXC9i6C.png)|Life           |Irregular   |Support    |
-|![](https://i.imgur.com/Xe68knt.png)|Space          |Irregular   |Support    |
-|![](https://i.imgur.com/kp4oe2F.png)|Sealing        |Irregular   |Support    |
+|![](https://i.imgur.com/hNKSuTw.png)|Earth          |Elemental   |Defensive  |
+|![](https://i.imgur.com/X2C8Y5o.png)|Water          |Elemental   |Defensive  |
+|![](https://i.imgur.com/94QWvBj.png)|Wind           |Elemental   |Ofensive   |
+|![](https://i.imgur.com/J4udy7I.png)|Fire           |Elemental   |Ofensive   |
+|![](https://i.imgur.com/4gWwoJ0.png)|Lightning      |Combination |Ofensive   |
+|![](https://i.imgur.com/J4udy7I.png)|Explosion      |Combination |Ofensive   |
+|![](https://i.imgur.com/JZfoDgs.png)|Ice            |Combination |Defensive  |
+|![](https://i.imgur.com/tFXi4IJ.png)|Plant          |Combination |Defensive  |
+|![](https://i.imgur.com/wr0hmai.png)|Light          |Irregular   |Ofensive   |
+|![](https://i.imgur.com/YjlDRpA.png)|Darkness       |Irregular   |Defensive  |
+|![](https://i.imgur.com/crVUk1B.png)|Permeation     |Irregular   |Support    |
+|![](https://i.imgur.com/anh21o2.png)|Beast          |Irregular   |Ofensive   |
+|![](https://i.imgur.com/t2hSKsx.png)|Minerals       |Derivative  |Defensive  |
+|![](https://i.imgur.com/xvhfc7Q.png)|Time           |Irregular   |Support    |
+|![](https://i.imgur.com/9SscX6R.png)|Sound          |Derivative  |Support    |
+|![](https://i.imgur.com/yii3pJ6.png)|Life           |Irregular   |Support    |
+|![](https://i.imgur.com/i6XiM0f.png)|Space          |Irregular   |Support    |
+|![](https://i.imgur.com/YNklRmb.png)|Sealing        |Irregular   |Support    |
 
