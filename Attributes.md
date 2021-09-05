@@ -1,5 +1,5 @@
-# Attributes
 Magic attributes can be divided into four types and may be: elemental, combination, derivative or irregular
+
 ### **Types of attributes**
 | **Name** | **Description** | **Curiosities** |
 |-----|-----|-----|
@@ -42,7 +42,7 @@ Due to its origin an attribute can be a middle ground between two classes.
 |![](https://i.imgur.com/hNKSuTw.png)|Earth          |Elemental   |Defensive  |
 |![](https://i.imgur.com/X2C8Y5o.png)|Water          |Elemental   |Defensive  |
 |![](https://i.imgur.com/94QWvBj.png)|Wind           |Elemental   |Ofensive   |
-|![](https://i.imgur.com/J4udy7I.png)|Fire           |Elemental   |Ofensive   |
+|![](https://i.imgur.com/MS5kKak.png)|Fire           |Elemental   |Ofensive   |
 |![](https://i.imgur.com/4gWwoJ0.png)|Lightning      |Combination |Ofensive   |
 |![](https://i.imgur.com/J4udy7I.png)|Explosion      |Combination |Ofensive   |
 |![](https://i.imgur.com/JZfoDgs.png)|Ice            |Combination |Defensive  |
