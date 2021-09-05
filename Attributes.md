@@ -39,22 +39,22 @@ Due to its origin an attribute can be a middle ground between two classes.
 ### **Attributes Table**
 | **Icon** | **Attribute** | **Type**   | **Class** |
 |----------|---------------|------------|-----------|
-|![](https://i.imgur.com/hNKSuTw.png)|Earth          |Elemental   |Defensive  |
-|![](https://i.imgur.com/X2C8Y5o.png)|Water          |Elemental   |Defensive  |
-|![](https://i.imgur.com/94QWvBj.png)|Wind           |Elemental   |Ofensive   |
-|![](https://i.imgur.com/MS5kKak.png)|Fire           |Elemental   |Ofensive   |
-|![](https://i.imgur.com/4gWwoJ0.png)|Lightning      |Combination |Ofensive   |
-|![](https://i.imgur.com/J4udy7I.png)|Explosion      |Combination |Ofensive   |
-|![](https://i.imgur.com/JZfoDgs.png)|Ice            |Combination |Defensive  |
-|![](https://i.imgur.com/tFXi4IJ.png)|Plant          |Combination |Defensive  |
-|![](https://i.imgur.com/wr0hmai.png)|Light          |Irregular   |Ofensive   |
-|![](https://i.imgur.com/YjlDRpA.png)|Darkness       |Irregular   |Defensive  |
-|![](https://i.imgur.com/crVUk1B.png)|Permeation     |Irregular   |Support    |
-|![](https://i.imgur.com/anh21o2.png)|Beast          |Irregular   |Ofensive   |
-|![](https://i.imgur.com/t2hSKsx.png)|Minerals       |Derivative  |Defensive  |
-|![](https://i.imgur.com/xvhfc7Q.png)|Time           |Irregular   |Support    |
-|![](https://i.imgur.com/9SscX6R.png)|Sound          |Derivative  |Support    |
-|![](https://i.imgur.com/yii3pJ6.png)|Life           |Irregular   |Support    |
-|![](https://i.imgur.com/i6XiM0f.png)|Space          |Irregular   |Support    |
-|![](https://i.imgur.com/YNklRmb.png)|Sealing        |Irregular   |Support    |
+|![](https://i.imgur.com/hNKSuTw.png)| [Earth](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Earth)           |Elemental   |Defensive  |
+|![](https://i.imgur.com/X2C8Y5o.png)| [Water](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Water)           |Elemental   |Defensive  |
+|![](https://i.imgur.com/94QWvBj.png)| [Wind](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Wind)             |Elemental   |Ofensive   |
+|![](https://i.imgur.com/MS5kKak.png)| [Fire](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Fire)             |Elemental   |Ofensive   |
+|![](https://i.imgur.com/4gWwoJ0.png)| [Lightning](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Lightning)   |Combination |Ofensive   |
+|![](https://i.imgur.com/J4udy7I.png)| [Explosion](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Explosion)   |Combination |Ofensive   |
+|![](https://i.imgur.com/JZfoDgs.png)| [Ice](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Ice)               |Combination |Defensive  |
+|![](https://i.imgur.com/tFXi4IJ.png)| [Plant](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Plant)           |Combination |Defensive  |
+|![](https://i.imgur.com/wr0hmai.png)| [Light](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Light)           |Irregular   |Ofensive   |
+|![](https://i.imgur.com/YjlDRpA.png)| [Darkness](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Darkness)     |Irregular   |Defensive  |
+|![](https://i.imgur.com/crVUk1B.png)| [Permeation](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Permeation) |Irregular   |Support    |
+|![](https://i.imgur.com/anh21o2.png)| [Beast](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Beast)           |Irregular   |Ofensive   |
+|![](https://i.imgur.com/t2hSKsx.png)| [Minerals](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Minerals)     |Derivative  |Defensive  |
+|![](https://i.imgur.com/xvhfc7Q.png)| [Time](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Time)             |Irregular   |Support    |
+|![](https://i.imgur.com/9SscX6R.png)| [Sound](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)                |Derivative  |Support    |
+|![](https://i.imgur.com/yii3pJ6.png)| [Life](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)                 |Irregular   |Support    |
+|![](https://i.imgur.com/i6XiM0f.png)| [Space](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)                |Irregular   |Support    |
+|![](https://i.imgur.com/YNklRmb.png)| [Sealing](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)              |Irregular   |Support    |
 
