@@ -4,9 +4,10 @@ Magic attributes can be divided into four types and may be: elemental, combinati
 | **Name** | **Description** | **Curiosities** |
 |-----|-----|-----|
 |<img src="https://i.imgur.com/VbWwHKc.png" width="50" height="50"> **Elemental:** |All the attributes of this type are closest to nature. |Elemental type attributes have an advantage when using "natural" type spells |
-|<img src="https://i.imgur.com/sSRDdMF.png" width="50" height="50"> **Combination:** |Are formed from the combination of two attributes, usually attributes of the elemental type. | The attribute class may be different from the one that originated it. |  
-|<img src="https://i.imgur.com/GsdhcpE.png" width="50" height="50"> **Derivative:** |Derivative attributes, are variants of an attribute  |The minerals attribute is derived from the earth attribute for example |
-|<img src="https://i.imgur.com/d2voEoL.png" width="50" height="50"> **Irregular:** |Attributes of the irregular type, are attributes that are not derived or combining a specific elemental attribute or is not yet aware of their source to become and uncertain. |They are attributes with unpredictable spells. |
+
+|<img src="https://i.imgur.com/GsdhcpE.png" width="50" height="50"> **Derivative:** |Derived type attributes are attributes that are variants of an attribute or have the interference of more than one attribute in its creation.  |The minerals attribute is derived from the earth attribute for example |
+
+|<img src="https://i.imgur.com/d2voEoL.png" width="50" height="50"> **Irregular:** |Attributes of the irregular type, are attributes that are not derived or  a specific elemental attribute or is not yet aware of their source to become and uncertain. |They are attributes with unpredictable spells. |
 
 
 
