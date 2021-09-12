@@ -1,5 +1,6 @@
 Earth attribute is linked to almost anything that is soil, sand, stones, rocks, or dust.  
-Curiosities about [minerals](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Minerals) are so diverse that mana along with human curiosity, created a new attribute being the Mineral and along with that the earth attribute cannot control or create minerals.
+
+Curiosities about [minerals](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Minerals) are so diverse that mana along with human curiosity, created a new attribute being the Mineral and along with that the earth attribute cannot control or create minerals.  
 
 | **Spell Type**   | **Icon**                            | **Name**       | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|----------------|--------------|----------|-------------|
