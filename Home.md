@@ -1,5 +1,5 @@
 
-<h1 align="center">![](https://i.imgur.com/JDBpaYC.png)</h1>
+![](https://i.imgur.com/JDBpaYC.png)
 
 <h1 align="center">Welcome to the Magic Warriors mod wiki</h1>
 
