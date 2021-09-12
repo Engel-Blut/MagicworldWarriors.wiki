@@ -42,10 +42,10 @@ Due to its origin an attribute can be a middle ground between two classes.
 |<img src="https://i.imgur.com/X2C8Y5o.png" width="100" height="100">| [Water](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Water)           |Elemental   |Defensive  |
 |<img src="https://i.imgur.com/94QWvBj.png" width="100" height="100">| [Wind](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Wind)             |Elemental   |Ofensive   |
 |<img src="https://i.imgur.com/MS5kKak.png" width="100" height="100">| [Fire](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Fire)             |Elemental   |Ofensive   |
-|<img src="https://i.imgur.com/4gWwoJ0.png" width="100" height="100">| [Lightning](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Lightning)   |Combination |Ofensive   |
-|<img src="https://i.imgur.com/J4udy7I.png" width="100" height="100">| [Explosion](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Explosion)   |Combination |Ofensive   |
-|<img src="https://i.imgur.com/JZfoDgs.png" width="100" height="100">| [Ice](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Ice)               |Combination |Defensive  |
-|<img src="https://i.imgur.com/tFXi4IJ.png" width="100" height="100">| [Plant](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Plant)           |Combination |Defensive  |
+|<img src="https://i.imgur.com/4gWwoJ0.png" width="100" height="100">| [Lightning](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Lightning)   |Derivative  |Ofensive   |
+|<img src="https://i.imgur.com/J4udy7I.png" width="100" height="100">| [Explosion](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Explosion)   |Derivative  |Ofensive   |
+|<img src="https://i.imgur.com/JZfoDgs.png" width="100" height="100">| [Ice](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Ice)               |Derivative  |Defensive  |
+|<img src="https://i.imgur.com/tFXi4IJ.png" width="100" height="100">| [Plant](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Plant)           |Derivative  |Defensive  |
 |<img src="https://i.imgur.com/wr0hmai.png" width="100" height="100">| [Light](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Light)           |Irregular   |Ofensive   |
 |<img src="https://i.imgur.com/YjlDRpA.png" width="100" height="100">| [Darkness](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Darkness)     |Irregular   |Defensive  |
 |<img src="https://i.imgur.com/crVUk1B.png" width="100" height="100">| [Permeation](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Permeation) |Irregular   |Support    |
