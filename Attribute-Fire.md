@@ -1,3 +1,5 @@
+Fire attribute users are able to create, manipulate fire, and change the temperature of the fire and its surroundings to a warmer one, if necessary.  
+
 | **Spell Type**   | **Icon**                            | **Name**         | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|------------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |Phoenix flames    |Self          |100       | |
