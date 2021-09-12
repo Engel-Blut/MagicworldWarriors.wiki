@@ -15,7 +15,6 @@
 [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)  
 *  [⚜️ **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
 *  [📕 **Grimoire**](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire)  
-*  [📜 **Spells**](https://github.com/Engel-Blut/MagicWorld/wiki/spells)  
 *  [👑 **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)   
 [🌎 **Structures**](https://github.com/Engel-Blut/MagicWorld/wiki/world-generation-and-structures)  
 
