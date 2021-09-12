@@ -1,3 +1,6 @@
+The user of the wind attribute can perfectly generate and control the air, thus creating a wide variety of spells, such as creating controlled gusts of wind, tornadoes, etc.  
+Through the air is in almost everything, many attributes have their interference in its creation and it also has very different spells due to its easy manipulation.
+
 | **Spell Type**   | **Icon**                            | **Name**           | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|--------------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |Wind rose authority |Self          |100       | |
