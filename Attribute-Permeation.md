@@ -1,3 +1,6 @@
+The permeation attribute has its origin in the combination of light and darkness attributes.  
+The user of the permeation attribute is capable of becoming invisible and undetectable, making living beings invisible, creating, shaping and manipulating invisible objects and beings.
+
 | **Spell Type**   | **Icon**                            | **Name**           | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|--------------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |                    |Self          |100       | |
