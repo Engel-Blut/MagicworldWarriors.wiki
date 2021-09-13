@@ -1,3 +1,6 @@
+The minerals attribute has its origin in a derivative of the [earth](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Earth) attribute.  
+The minerals attribute user can create, shape and manipulate minerals.  
+
 | **Spell Type**   | **Icon**                            | **Name**           | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|--------------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |                    |Self          |100       | |
