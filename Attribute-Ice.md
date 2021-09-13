@@ -1,3 +1,6 @@
+The ice attribute influences your creation of the wind and water attributes.
+Ice attribute users can manipulate and create ice, in addition to being able to lower the temperature around them.
+
 | **Spell Type**   | **Icon**                            | **Name**        | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|-----------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |                 |Self          |100       | |
