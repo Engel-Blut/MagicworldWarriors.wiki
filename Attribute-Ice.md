@@ -1,4 +1,4 @@
-The ice attribute influences your creation of the wind and water attributes.
+The ice attribute influences your creation of the [wind](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Wind) and [water](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Water) attributes.
 Ice attribute users can manipulate and create ice, in addition to being able to lower the temperature around them.
 
 | **Spell Type**   | **Icon**                            | **Name**        | **Distance** | **Cost** | **Ability** |
