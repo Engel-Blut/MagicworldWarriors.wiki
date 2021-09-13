@@ -1,8 +1,5 @@
 Magic attributes can be divided into four types and may be: elemental, combination, derivative or irregular
 
-<span color="red">red</span>
-
-
 ### **Types of attributes**
 | **Name** | **Description** | **Curiosities** |
 |-----|-----|-----|
