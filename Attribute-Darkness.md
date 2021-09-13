@@ -1,3 +1,6 @@
+The darkness attribute is a discovered attribute and no knowledge of it is necessary to determine its origin.  
+The darkness attribute is the power to create, shape and manipulate darkness and shadows.
+
 | **Spell Type**   | **Icon**                            | **Name**           | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|--------------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |                    |Self          |100       | |
