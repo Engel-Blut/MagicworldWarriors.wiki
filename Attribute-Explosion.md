@@ -1,3 +1,5 @@
+The explosion attribute is derived from the fire and earth attributes, this attribute when discovered was classified as quite dangerous for even the user.
+
 | **Spell Type**   | **Icon**                            | **Name**          | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|-------------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |                   |Self          |100       | |
