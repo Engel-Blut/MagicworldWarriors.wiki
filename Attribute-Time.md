@@ -8,7 +8,7 @@ Some magical objects were created by magicians so that they can have more precis
 |**Attack**        |![](                               ) |Suspension of Time   |Long          |70        |Suspend time |	
 |**Defense**       |![](                               ) |Time dash            |Self          |60        |Dash forward |	
 |**Supplementary** |![](                               ) |Acceleration of time |Self          |50        |Accelerates body regeneration|	
-|**Natural**       |![](                               ) |                     |              |          | |	
+|**Natural**       |![](                               ) |**Chrono Anchor**    |              |          | |	
 
 
 
