@@ -1,3 +1,5 @@
+Lightning attribute is derived from the [wind](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Wind) and [fire](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Fire) attribute, so it is a very broad attribute in its utilities.
+
 | **Spell Type**   | **Icon**                            | **Name**        | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|-----------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |Divine lightning |Self          |100       | |
