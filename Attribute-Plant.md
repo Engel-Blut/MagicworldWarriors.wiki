@@ -1,3 +1,6 @@
+The plant attribute has its origin derived from the [earth](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Earth) and [water](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Water) attributes.
+Magic users of the plant attribute can create and manipulate all types of plant, the attribute can be very broad in its utilities as attacks, defenses and support.
+
 | **Spell Type**   | **Icon**                            | **Name**       | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|----------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |                |Self          |100       | |
