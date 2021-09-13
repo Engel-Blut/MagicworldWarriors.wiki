@@ -1,3 +1,6 @@
+The light attribute is a discovered attribute and no knowledge of it is necessary to determine its origin.
+The user can create, shape and manipulate visible light.
+
 | **Spell Type**   | **Icon**                            | **Name**           | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|--------------------|--------------|----------|-------------|
 |**Aura**          |![](                               ) |                    |Self          |100       | |
