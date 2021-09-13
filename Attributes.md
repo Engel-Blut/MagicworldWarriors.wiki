@@ -48,7 +48,7 @@ Due to its origin an attribute can be a middle ground between two classes.
 |<img src="https://i.imgur.com/tFXi4IJ.png" width="100" height="100">| [Plant](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Plant)           |Derivative  |Defensive  |
 |<img src="https://i.imgur.com/wr0hmai.png" width="100" height="100">| [Light](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Light)           |Irregular   |Ofensive   |
 |<img src="https://i.imgur.com/YjlDRpA.png" width="100" height="100">| [Darkness](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Darkness)     |Irregular   |Defensive  |
-|<img src="https://i.imgur.com/crVUk1B.png" width="100" height="100">| [Permeation](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Permeation) |Irregular   |Support    |
+|<img src="https://i.imgur.com/crVUk1B.png" width="100" height="100">| [Permeation](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Permeation) |Derivative  |Support    |
 |<img src="https://i.imgur.com/anh21o2.png" width="100" height="100">| [Beast](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Beast)           |Irregular   |Ofensive   |
 |<img src="https://i.imgur.com/t2hSKsx.png" width="100" height="100">| [Minerals](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Minerals)     |Derivative  |Defensive  |
 |<img src="https://i.imgur.com/xvhfc7Q.png" width="100" height="100">| [Time](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Time)             |Irregular   |Support    |
