@@ -3,11 +3,11 @@ Through the air is in almost everything, many attributes have their interference
 
 | **Spell Type**   | **Icon**                            | **Name**      | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|---------------|--------------|----------|-------------|
-|**Aura**          |![](                               ) |Ruler of heaven|Self          |100       |Flying skill and fast |
-|**Attack**        |![](                               ) |Air slash      |Long          |70        |Flying wall impact damage  |	
-|**Defense**       |![](                               ) |Gust of wind   |Long          |60        |Levitates the creature hit |	
-|**Supplementary** |![](                               ) |Wind cuffs     |Short         |50        |Wind cuffs hold hands and waves of wind immobilize the rest of the body. |	
-|**Natural**       |![](                               ) |**Wind blades**|              |100       | |	
+|**Aura**          |<img src="" width="40" height="40">|Ruler of heaven|Self          |100       |Flying skill and fast|
+|**Attack**        |<img src="https://i.imgur.com/fwjyHmp.png" width="40" height="40">|Air slash      |Long          |70        |Flying wall impact damage|	
+|**Defense**       |<img src="" width="40" height="40">|Gust of wind   |Long          |60        |Levitates the creature hit|	
+|**Supplementary** |<img src="" width="40" height="40">|Wind cuffs     |Short         |50        |Wind cuffs hold hands and waves of wind immobilize the rest of the body|	
+|**Natural**       |<img src="" width="40" height="40">|**Wind blades**|              |100       | |	
 
 
 
