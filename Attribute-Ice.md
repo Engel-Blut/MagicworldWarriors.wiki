@@ -3,11 +3,11 @@ Ice attribute users can manipulate and create ice, in addition to being able to 
 
 | **Spell Type**   | **Icon**                            | **Name**       | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|----------------|--------------|----------|-------------|
-|**Aura**          |![](                               ) |Ice Armor       |Self          |100       |Strength and resistance due to layers of ice. |
-|**Attack**        |![](                               ) |Ice Funeral     |Long          |70        |Freeze the creature hit |	
-|**Defense**       |![](                               ) |Ice wall        |Short         |60        |Ice barrier around the affected person |	
-|**Supplementary** |![](                               ) |Ice regeneration|Self          |50        |Ice closes and heals your wounds |	
-|**Natural**       |![](                               ) |**Icy golem**   |              |100       | |	
+|**Aura**          |<img src="" width="40" height="40">|Ice Armor       |Self          |100       |Strength and resistance due to layers of ice.|
+|**Attack**        |<img src="https://i.imgur.com/KlAC0r8.png" width="40" height="40">|Ice Funeral     |Long          |70        |Freeze the creature hit|	
+|**Defense**       |<img src="" width="40" height="40">|Ice wall        |Short         |60        |Ice barrier around the affected person|	
+|**Supplementary** |<img src="" width="40" height="40">|Ice regeneration|Self          |50        |Ice closes and heals your wounds|	
+|**Natural**       |<img src="" width="40" height="40">|**Icy golem**   |              |100       | |	
 
 
 
