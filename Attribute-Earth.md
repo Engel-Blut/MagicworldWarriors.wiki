@@ -4,11 +4,11 @@ Curiosities about [minerals](https://github.com/Engel-Blut/MagicWorld/wiki/Attri
 
 | **Spell Type**   | **Icon**                            | **Name**     | **Distance** | **Cost** | **Ability** |
 |------------------|-------------------------------------|--------------|--------------|----------|-------------|
-|**Aura**          |![](                               ) |Dust armor    |Self          |100       |Layers of dust create an armor. |
-|**Attack**        |![](                               ) |Stone arrow   |Long          |70        |Wall impact damage |	
-|**Defense**       |![](                               ) |Mud wall      |Short         |60        |Earth barrier around the affected person |	
-|**Supplementary** |![](                               ) |Sandstorm     |Field         |50        |Sand storm comes whoever is around |	
-|**Natural**       |![](                               ) |**Rock golem**|              |100       | |	
+|**Aura**          |<img src="" width="40" height="40">|Dust armor    |Self          |100       |Layers of dust create an armor.|
+|**Attack**        |<img src="https://i.imgur.com/rDl8JKo.png" width="40" height="40">|Stone arrow   |Long          |70        |Wall impact damage|	
+|**Defense**       |<img src="" width="40" height="40">|Mud wall      |Short         |60        |Earth barrier around the affected person|	
+|**Supplementary** |<img src="" width="40" height="40">|Sandstorm     |Field         |50        |Sand storm comes whoever is around|	
+|**Natural**       |<img src="" width="40" height="40">|**Rock golem**|              |100       | |	
 
 
 
