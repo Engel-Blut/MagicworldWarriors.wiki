@@ -4,6 +4,6 @@ Showcase videos can also be sent to me, as I will also place them on the pages w
 
 |**Language**|**Page**|
 |------------|--------|
-|English     |[Tutorials](https://github.com/Engel-Blut/MagicWarriors/wiki/Tutorials-English)|
-|Portuguese  |[Tutoriais](https://github.com/Engel-Blut/MagicWarriors/wiki/Tutorials-Portuguese)|
+|English     |[Click here](https://github.com/Engel-Blut/MagicWarriors/wiki/Tutorials-English)|
+|Portuguese  |[Click here](https://github.com/Engel-Blut/MagicWarriors/wiki/Tutorials-Portuguese)|
 
