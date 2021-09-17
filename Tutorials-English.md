@@ -1,4 +1,4 @@
-Page for tutorials and showcase videos in English
+Page for tutorials and showcase videos in English  
 **Note: The post date is in the form day/month/year**
 
 | **author** | **post date** | **Link** | **Video focus** |
