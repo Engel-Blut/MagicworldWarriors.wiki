@@ -20,9 +20,9 @@ Due to its origin an attribute can be a middle ground between two classes.
  
 | **Icon** | **Class** |  
 |----------|-----------|
-|<img src="https://i.imgur.com/K8QMe80.png" width="50" height="50">|Ofensive   |  
-|<img src="https://i.imgur.com/WTxr4S3.png" width="50" height="50">|Defensive  |  
-|<img src="https://i.imgur.com/nilPzOa.png" width="50" height="50">|Supplementary    |  
+|<img src="https://i.imgur.com/HWE67Zo.png" width="50" height="50">|Ofensive  |  
+|<img src="https://i.imgur.com/EEpuKOu.png" width="50" height="50">|Defensive |  
+|<img src="https://i.imgur.com/hLiaRaW.png" width="50" height="50">|Support   |  
 
 
 
