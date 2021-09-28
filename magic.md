@@ -26,10 +26,33 @@ To be able to absorb natural mana from your surrounding and necessary that you h
 
 Mages who are capable of using natural magic are capable of unprecedented feats that can completely change the fate of their battles.
 
+# Spell, Mana cost and Cooldown
+* When an individual has a magic [attribute](https://github.com/Engel-Blut/MagicWarriors/wiki/Attributes), she can use five types of spells and for the spell to be activated it requires mana, each spell has a mana cost.  
+* Cooldown is the time needed to use that spell again  
 
+**spell aura**  
+covers your body granting you skills and physical improvements.  
 
+**spell attack**  
+magic to somehow attack enemies.  
 
+**Spell Defense**  
+magic to defend you or avoid attacks  
 
+**spell supplementary**  
+one to help you in some way, it can be purely supportive or it can be offensive or defensive.  
+
+**Spell Natural**  
+only appears and can be activated if you are natural mana user  
+the attribute [class](https://github.com/Engel-Blut/MagicWarriors/wiki/Attributes) defines which side the spell will tend to be offensive, defensive or supportive  
+
+| **spell**   | **Coast** | **Cooldown** | 
+|-------------|-----------|--------------|
+|Aura         |100        |10 Minutes    |
+|Attack       |70         |2 Minutes     |
+|Defense      |60         |2 Minutes     |
+|Supplementary|50         |2 Minutes     |
+|Natural      |100        |30 Minutes    |
 
 
 
