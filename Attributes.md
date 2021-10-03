@@ -52,7 +52,7 @@ Due to its origin an attribute can be a middle ground between two classes.
 |<img src="https://i.imgur.com/anh21o2.png" width="100" height="100">| [Beast](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Beast)           |Irregular   |Ofensive   |
 |<img src="https://i.imgur.com/t2hSKsx.png" width="100" height="100">| [Minerals](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Minerals)     |Derivative  |Ofensive   |
 |<img src="https://i.imgur.com/xvhfc7Q.png" width="100" height="100">| [Time](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Time)             |Irregular   |Support    |
-|<img src="https://i.imgur.com/9SscX6R.png" width="100" height="100">| [Sound](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)                |Derivative  |Support    |
+|<img src="https://i.imgur.com/9SscX6R.png" width="100" height="100">| [Sound](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Sound)                |Derivative  |Support    |
 |<img src="https://i.imgur.com/yii3pJ6.png" width="100" height="100">| [Life](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)                 |Irregular   |Support    |
 |<img src="https://i.imgur.com/i6XiM0f.png" width="100" height="100">| [Space](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)                |Irregular   |Support    |
 |<img src="https://i.imgur.com/YNklRmb.png" width="100" height="100">| [Sealing](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)              |Irregular   |Support    |
