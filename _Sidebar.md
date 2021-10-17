@@ -6,6 +6,8 @@
 [🏅 **Credits**](https://github.com/Engel-Blut/MagicWorld/wiki/credits)  
 [🎬 **Tutorials**](https://github.com/Engel-Blut/MagicWarriors/wiki/Tutorials)
 
+***
+
 ### **🎮 Gameplay**  
 [🌎 **Structures**](https://github.com/Engel-Blut/MagicWorld/wiki/world-generation-and-structures)  
 [![](https://i.imgur.com/vM18f78.png) **Environment**](https://github.com/Engel-Blut/MagicWorld/wiki/environment)  
