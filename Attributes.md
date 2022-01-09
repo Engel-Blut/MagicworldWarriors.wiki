@@ -53,7 +53,7 @@ Due to its origin an attribute can be a middle ground between two classes.
 | 13     |<img src="https://i.imgur.com/t2hSKsx.png" width="75" height="75">| [Minerals](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Minerals)     |Derivative  |Ofensive   |
 | 14     |<img src="https://i.imgur.com/xvhfc7Q.png" width="75" height="75">| [Time](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Time)             |Irregular   |Support    |
 | 15     |<img src="https://i.imgur.com/9SscX6R.png" width="75" height="75">| [Sound](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Sound)                |Derivative  |Support    |
-| 16     |<img src="https://i.imgur.com/yii3pJ6.png" width="75" height="75">| [Life](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)                 |Irregular   |Support    |
-| 17     |<img src="https://i.imgur.com/i6XiM0f.png" width="75" height="75">| [Space](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)                |Irregular   |Support    |
-| 18     |<img src="https://i.imgur.com/YNklRmb.png" width="75" height="75">| [Sealing](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)              |Irregular   |Support    |
+| 16     |<img src="https://i.imgur.com/yii3pJ6.png" width="75" height="75">| [Life](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Life)                 |Irregular   |Support    |
+| 17     |<img src="https://i.imgur.com/i6XiM0f.png" width="75" height="75">| [Space](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Space)                |Irregular   |Support    |
+| 18     |<img src="https://i.imgur.com/YNklRmb.png" width="75" height="75">| [Sealing](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Sealing)              |Irregular   |Support    |
 
