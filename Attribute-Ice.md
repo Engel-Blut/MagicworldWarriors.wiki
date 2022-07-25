@@ -3,7 +3,7 @@ Ice attribute users can manipulate and create ice, in addition to being able to 
 
 | **Spell Type**  | **Icon**                                                         | **Name**       | **Distance** | **Ability** |
 |-----------------|------------------------------------------------------------------|----------------|--------------|-------------|
-|**Aura**         |<img src="                               " width="40" height="40">|Ice Armor       |Self |Strength and resistance due to layers of ice.|
+|**Aura**         |<img src="https://i.imgur.com/Nj29pfx.png" width="40" height="40">|Ice Armor       |Self |Strength and resistance due to layers of ice.|
 |**Attack**       |<img src="https://i.imgur.com/KlAC0r8.png" width="40" height="40">|Ice Funeral     |Long |Freeze the creature hit|	
 |**Defense**      |<img src="https://i.imgur.com/eCqWwYP.png" width="40" height="40">|Ice wall        |Short|Ice barrier around the affected person|	
 |**Supplementary**|<img src="https://i.imgur.com/1K1r1lX.png" width="40" height="40">|Ice regeneration|Self |Ice closes and heals your wounds|	
