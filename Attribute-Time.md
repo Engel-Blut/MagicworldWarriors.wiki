@@ -4,7 +4,7 @@ Some magical objects were created by magicians so that they can have more precis
 
 | **Spell Type**  | **Icon**                                                         | **Name**           | **Distance** | **Ability** |
 |-----------------|------------------------------------------------------------------|--------------------|--------------|-------------|
-|**Aura**         |<img src="                               " width="40" height="40">|Temporal aura       |Self|Accelerates body movement and healing.|
+|**Aura**         |<img src="https://i.imgur.com/b8K5D9p.png" width="40" height="40">|Temporal aura       |Self|Accelerates body movement and healing.|
 |**Attack**       |<img src="https://i.imgur.com/b3VcoKS.png" width="40" height="40">|Suspension of Time  |Long|Suspend time|	
 |**Defense**      |<img src="https://i.imgur.com/6m6MJZP.png" width="40" height="40">|Time dash           |Self|Dash forward|	
 |**Supplementary**|<img src="https://i.imgur.com/Un2OC1G.png" width="40" height="40">|Acceleration of time|Self|Accelerates body regeneration|	
