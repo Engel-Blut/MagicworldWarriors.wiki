@@ -3,7 +3,7 @@ Magic users of the plant attribute can create and manipulate all types of plant,
 
 | **Spell Type**  | **Icon**                                                         | **Name**      | **Distance** | **Ability** |
 |-----------------|------------------------------------------------------------------|---------------|--------------|-------------|
-|**Aura**         |<img src="                               " width="40" height="40">|Nature's aura  |Self|All physical attributes are improved|
+|**Aura**         |<img src="https://i.imgur.com/wDYWUtU.png" width="40" height="40">|Nature's aura  |Self|All physical attributes are improved|
 |**Attack**       |<img src="https://i.imgur.com/6lT2cUq.png" width="40" height="40">|Poisonous Thorn|Long|Poisons and damages the affected person|	
 |**Defense**      |<img src="https://i.imgur.com/QwgyNCN.png" width="40" height="40">|Prickly vine   |Long|vines hold the hit|	
 |**Supplementary**|<img src="https://i.imgur.com/DZ2EE1q.png" width="40" height="40">|healing pollen |Self|magic pollen heals your life|	
