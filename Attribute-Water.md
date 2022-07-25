@@ -3,7 +3,7 @@ The [ice](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Ice) attrib
  
 | **Spell Type**  | **Icon**                                                         | **Name**              | **Distance** | **Ability** |
 |-----------------|------------------------------------------------------------------|-----------------------|--------------|-------------|
-|**Aura**         |<img src="https://i.imgur.com/zx0jVlt.png" width="40" height="40">|Blessing of the waters |Self |Adaptable, blessed with regeneration|
+|**Aura**         |<img src="https://i.imgur.com/hgEN8Ng.png" width="40" height="40">|Blessing of the waters |Self |Adaptable, blessed with regeneration|
 |**Attack**       |<img src="https://i.imgur.com/9u4iT69.png" width="40" height="40">|Water bullets          |Long |Drowning damage|	
 |**Defense**      |<img src="https://i.imgur.com/CNRYoSR.png" width="40" height="40">|Pressure               |Field|Near the user the enemies felt an enormous pressure|	
 |**Supplementary**|<img src="https://i.imgur.com/EndusQV.png" width="40" height="40">|Bubble bath            |Short|Regenerates life and removes fire and poison|	
