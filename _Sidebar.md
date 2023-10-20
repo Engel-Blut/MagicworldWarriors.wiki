@@ -11,7 +11,7 @@
 ***
 
 ### **🎮 Gameplay**  
-[📄 **Recipes**](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)  
+[![](https://i.imgur.com/4vC8dp1.png) **Recipes**](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)  
 [![](https://i.imgur.com/nEZ2jIM.png) **Items**](https://github.com/Engel-Blut/MagicWorld/wiki/items)  
 [![](https://i.imgur.com/HFH4r3p.png) **Blocks**](https://github.com/Engel-Blut/MagicWorld/wiki/blocks)  
 [![](https://i.imgur.com/iDD5yyn.png) **Tools And Armors**](https://github.com/Engel-Blut/MagicWorld/wiki/tools-and-armors)  
