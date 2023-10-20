@@ -20,7 +20,7 @@
 [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)
 * [⚜️ **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
 * [![](https://i.imgur.com/XJsdXpx.png) **Grimoire**](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire)  
-* [👑 **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)    
+* [![](https://i.imgur.com/4vC8dp1.png) **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)    
 
 
 
