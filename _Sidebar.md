@@ -20,9 +20,15 @@
 
 [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)
 * [![](https://i.imgur.com/vurR5DS.png) **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
-* [![](https://i.imgur.com/XJsdXpx.png) **Grimoire**](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire)  
 * [![](https://i.imgur.com/4vC8dp1.png) **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)    
 
+[![](https://i.imgur.com/XJsdXpx.png) **Grimoire**](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire)  
+* [![](https://i.imgur.com/WFi9v7Q.png) **Book**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/GrimoireBook)    
+* [![](https://i.imgur.com/iE2txiu.png) **Aura**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/GrimoireAura)    
+* [![](https://i.imgur.com/o37ZyB7.png) **Attack**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/GrimoireAttack)    
+* [![](https://i.imgur.com/xG4MWCe.png) **Defense**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/GrimoireDefense)    
+* [![](https://imgur.com/qxSG3ux) **Supplementary**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/GrimoireSupplementary)    
+* [![](https://i.imgur.com/lUl2a6A.png) **Supreme**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/GrimoireSupreme)    
 
 
 
