@@ -1,3 +1,7 @@
+*Every aura spell receives resistance effect*, the level of the effect depends on the amount of mana the user has, if it has 10 mana (full bar) the user will receive *resistance 10*
+
+If the user's mana reaches zero, the aura spell will be deactivated immediately.
+
 | **Attribute** | **Name**       | **Effect** | **Hability** |
 |---------------|----------------|------------|--------------|
 |Earth          |Dust Armor      |||
