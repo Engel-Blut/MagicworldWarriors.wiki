@@ -4,14 +4,14 @@ If the user's mana reaches zero, the aura spell will be deactivated immediately.
 
 | **Attribute** | **Name**       | **Effect** | **Hability** |
 |---------------|----------------|------------|--------------|
-|Earth          |Dust Armor      |||
-|Water          |blessed by water|||
-|Wind           |Ruler of heaven |||
-|Fire           |Flame of anger  |||
-|Lightning      |Divine lightning|||
-|Explosion      |Self-Detonation |||
-|Ice            |Ice Armor       |||
-|Plant          |Nature's aura   |||
+|Earth          |Dust Armor      |Absorption 10||
+|Water          |blessed by water|Regeneration 3, ConduitPower 3, Water breathing and dolphins Grace|when you rotate the oxygen bar it is always full, when you are swimming or it is raining your aura manipulates the water around it to damage the surrounding entities.|
+|Wind           |Ruler of heaven |Slow Falling, Haste 3 and Speed 3|freedom to fly and throw nearby entities into the air.|
+|Fire           |Flame of anger  |Fire Resisten, Strenght 3, Speed 2, haste 1|When attacked, fire is placed on the enemy and nearby entities can catch fire.|
+|Lightning      |Divine lightning|Speed 5 and Haste 5|When attacked, lightning strikes nearby entities|
+|Explosion      |Self-Detonation |Absorption 5||
+|Ice            |Ice Armor       |Absorption 5, Strenght 3 and Regeneration 1||
+|Plant          |Nature's aura   |Regeneration 3, Haste 3, speed 3, Strenght 3, Jump Boost 3 and Saturation, If it's night, the effects decrease by 1 level||
 |Light          |Starlight       |||
 |Darkness       |Shadow creature |||
 |Permeation     |the forgotten   |||
