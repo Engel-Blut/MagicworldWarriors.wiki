@@ -24,7 +24,7 @@
 
 [![](https://i.imgur.com/XJsdXpx.png) **Grimoire**](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire)  
 * [![](https://i.imgur.com/iNnzug2.png) **Book**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Book)    
-* [![](https://i.imgur.com/oqhyvp0.png) **Aura**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Aura)    
+* [![](<img src="https://i.imgur.com/oqhyvp0.png" width="100" height="100">) **Aura**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Aura)    
 * [![](https://i.imgur.com/8tBSbMN.png) **Attack**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Attack)    
 * [![](https://i.imgur.com/McQbar0.png) **Defense**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Defense)    
 * [![](https://i.imgur.com/Qdw7lCn.png) **Supplementary**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Supplementary)    
