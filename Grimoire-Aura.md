@@ -12,12 +12,12 @@ If the user's mana reaches zero, the aura spell will be deactivated immediately.
 |Explosion      |Explosive aura |Absorption 5|Constantly explodes anyone who approaches|
 |Ice            |Ice Armor       |Absorption 5, Strenght 3 and Regeneration 1|When attacked, the enemy is frozen.|
 |Plant          |Nature's aura   |Regeneration 3, Haste 3, speed 3, Strenght 3, Jump Boost 3 and Saturation, If it's night, the effects decrease by 1 level|a poisonous presence|
-|Light          |Starlight       |||
-|Darkness       |Shadow creature |||
-|Permeation     |the forgotten   |||
-|Beast          |Gorilla aura    |||
-|Minerals       |Diamond skin    |||
-|Time           |Temporal aura   |||
+|Light          |Starlight       ||When attacked, beams of light come out of the aura and disturb the enemy's senses.|
+|Darkness       |Shadow creature ||darkness consumes the attacker's field of vision.|
+|Permeation     |the forgotten   ||By pressing shift you divert all the attention of others near you.|
+|Beast          |Gorilla aura    ||Summons a beast with large fangs, how beastly.|
+|Minerals       |Diamond skin    |Nightvision, Strenght 4, Absorption 3 and Haste 3|When having some ore in the left hand, the player receives some benefit. Here is the list of materials and their benefits (click here)|
+|Time           |Temporal aura   |Regeneration 3, Haste 3 and Speed 3|the time around the player is different, players cannot adapt quickly enough to the negative effects of being close to someone with a temporal aura.|
 |Sound          ||||
 |Life           ||||
 |Space          ||||
