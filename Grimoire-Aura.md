@@ -22,4 +22,6 @@ If the user's mana reaches zero, the aura spell will be deactivated immediately.
 |Life           ||||
 |Space          ||||
 |Sealing        ||||
-
+|Mirror         ||||
+|Paint          ||||
+|Thread         ||||
