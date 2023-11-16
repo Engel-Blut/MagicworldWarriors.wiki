@@ -5,7 +5,7 @@ If the user's mana reaches zero, the aura spell will be deactivated immediately.
 | **Attribute** | **Name**       | **Effect** | **Hability** |
 |---------------|----------------|------------|--------------|
 |Earth          |Dust Armor      |Absorption 10||
-|Water          |blessed by water|Regeneration 3, ConduitPower 3, Water breathing and dolphins Grace|when you rotate the oxygen bar it is always full, when you are swimming or it is raining your aura manipulates the water around it to damage the surrounding entities.|
+|Water          |blessed by water|Regeneration 3, ConduitPower 3, Speed 3, Water breathing and dolphins Grace|when you rotate the oxygen bar it is always full, when you are swimming or it is raining your aura manipulates the water around it to damage the surrounding entities.|
 |Wind           |Ruler of heaven |Slow Falling, Haste 3 and Speed 3 and freedom to fly|throw nearby entities into the air.|
 |Fire           |Flame of anger  |Fire Resisten, Strenght 3, Speed 2, haste 1|When attacked, fire is placed on the enemy and nearby entities can catch fire.|
 |Lightning      |Divine lightning|Speed 5 and Haste 5|When attacked, lightning strikes nearby entities|
