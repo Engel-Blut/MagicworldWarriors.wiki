@@ -56,4 +56,7 @@ Due to its origin an attribute can be a middle ground between two classes.
 | 16     |<img src="https://i.imgur.com/yii3pJ6.png" width="75" height="75">| [Life](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Life)                 |Irregular   |Support    |
 | 17     |<img src="https://i.imgur.com/i6XiM0f.png" width="75" height="75">| [Space](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Space)                |Irregular   |Support    |
 | 18     |<img src="https://i.imgur.com/YNklRmb.png" width="75" height="75">| [Sealing](https://github.com/Engel-Blut/MagicWarriors/wiki/Attribute-Sealing)              |Irregular   |Support    |
-
+| ?     |<img src="" width="75" height="75">| [Chance]()              |???|???    |
+| ?     |<img src="" width="75" height="75">| [mythological]()              |???|???    |
+| ?     |<img src="" width="75" height="75">| [mythological]()              |???|???    |
+| ?     |<img src="" width="75" height="75">| [mythological]()              |???|???    |
