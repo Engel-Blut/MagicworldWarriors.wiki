@@ -8,7 +8,7 @@ If the user's mana reaches zero, the aura spell will be deactivated immediately.
 |<img src="https://i.imgur.com/hgEN8Ng.png" width="40" height="40">|Water          |blessed by water|Regeneration 3, ConduitPower 3, Speed 3, Water breathing and dolphins Grace|when you rotate the oxygen bar it is always full, when you are swimming or it is raining your aura manipulates the water around it to damage the surrounding entities.|
 |<img src="https://i.imgur.com/2ywthLY.png" width="40" height="40">|Wind           |Ruler of heaven |Slow Falling, Haste 3 and Speed 3 and freedom to fly|throw nearby entities into the air.|
 |<img src="https://i.imgur.com/DFGyNxD.png" width="40" height="40">|Fire           |Flame of anger  |Fire Resisten, Strenght 3, Speed 2, haste 1|When attacked, fire is placed on the enemy and nearby entities can catch fire.|
-|<img src="" width="40" height="40">|Lightning      |Divine lightning|Speed 5 and Haste 5|When attacked, lightning strikes nearby entities|
+|<img src="https://i.imgur.com/7bIzBdJ.png" width="40" height="40">|Lightning      |Divine lightning|Speed 5 and Haste 5|When attacked, lightning strikes nearby entities|
 |<img src="" width="40" height="40">|Explosion      |Explosive aura |Absorption 5|Constantly explodes anyone who approaches|
 |<img src="" width="40" height="40">|Ice            |Ice Armor       |Absorption 5, Strenght 3 and Regeneration 1|When attacked, the enemy is frozen.|
 |<img src="" width="40" height="40">|Plant          |Nature's aura   |Regeneration 3, Haste 3, speed 3, Strenght 3, Jump Boost 3 and Saturation, If it's night, the effects decrease by 1 level|a poisonous presence|
