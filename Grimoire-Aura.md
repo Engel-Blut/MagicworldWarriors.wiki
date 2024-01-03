@@ -2,7 +2,7 @@
 
 If the user's mana reaches zero, the aura spell will be deactivated immediately.
 
-| **Icon** | **Attribute** | **Name**       | **Effect** | **Hability** |
+| **Icon** | **Attribute** | **Name**       | **Potion Effect** | **Hability** |
 |----------|---------------|----------------|------------|--------------|
 |<img src="https://i.imgur.com/0hwfr4n.png" width="40" height="40">|Earth          |Dust Armor      |Absorption 10||
 |<img src="https://i.imgur.com/hgEN8Ng.png" width="40" height="40">|Water          |blessed by water|Regeneration 3, ConduitPower 3, Speed 3, Water breathing and dolphins Grace|when you rotate the oxygen bar it is always full, when you are swimming or it is raining your aura manipulates the water around it to damage the surrounding entities.|
