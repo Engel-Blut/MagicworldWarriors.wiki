@@ -4,7 +4,7 @@ If the user's mana reaches zero, the aura spell will be deactivated immediately.
 
 | **Icon** | **Attribute** | **Name**       | **Potion Effect** | **Hability** |
 |----------|---------------|----------------|------------|--------------|
-|<img src="https://i.imgur.com/0hwfr4n.png" width="40" height="40">|Earth          |Dust Armor      |Absorption 10||
+|<img src="https://i.imgur.com/0hwfr4n.png" width="40" height="40">|Earth          |Dust Armor      |Absorption 10|when the user is sneaking, entities are moved away from the user|
 |<img src="https://i.imgur.com/hgEN8Ng.png" width="40" height="40">|Water          |blessed by water|Regeneration 3, ConduitPower 3, Speed 3, Water breathing and dolphins Grace|when you rotate the oxygen bar it is always full, when you are swimming or it is raining your aura manipulates the water around it to damage the surrounding entities.|
 |<img src="https://i.imgur.com/2ywthLY.png" width="40" height="40">|Wind           |Ruler of heaven |Slow Falling, Haste 3 and Speed 3 and freedom to fly|throw nearby entities into the air.|
 |<img src="https://i.imgur.com/DFGyNxD.png" width="40" height="40">|Fire           |Flame of anger  |Fire Resisten, Strenght 3, Speed 2, haste 1|When attacked, fire is placed on the enemy and nearby entities can catch fire.|
