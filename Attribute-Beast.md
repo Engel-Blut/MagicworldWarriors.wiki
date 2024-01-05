@@ -5,7 +5,7 @@ the attribute user is linked with all creatures and with that link can convert h
 |-----------------|------------------------------------------------------------------|-------------|--------------|-------------|
 |**Aura**         |<img src="https://i.imgur.com/cAqM0kJ.png" width="40" height="40">|Gorilla aura |Self|Great strength, endurance and agility.|
 |**Attack**       |<img src="https://i.imgur.com/dXTvqCV.png" width="40" height="40">|Rain of Fangs    |Self|Strength of a bear attack and a claw equals energy|	
-|**Defense**      |<img src="https://i.imgur.com/xXcFGk5.png" width="40" height="40">|Rhino defense|Self|Person gains enormous resistance|	
+|**Defense**      |<img src="https://i.imgur.com/xXcFGk5.png" width="40" height="40">|Pack Bond|Self|Person gains enormous resistance|	
 |**Supplementary**|<img src="https://i.imgur.com/1OnLC7s.png" width="40" height="40">|Deer Boost   |Self|Gain great speed and perform great jumps|	
 |**Natural**      |<img src="                               " width="40" height="40">|**Gargoyle** |    ||	
 
