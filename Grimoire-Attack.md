@@ -1,1 +1,32 @@
-aaaaasdfsad
+| **Id** | **Attribute** | **Nome** | **Damage** | **Hability** |
+|--------|---------------|----------|------------|--------------|
+|1       |Earth          ||||
+|2       |Water          ||||
+|3       |Wind           ||||
+|4       |Fire           ||||
+|5       |Lightning      ||||
+|6       |Explosion      ||||
+|7       |Ice            ||||
+|8       |Plant          ||||
+|9       |Light          ||||
+|10      |Darkness       ||||
+|11      |Permeation     ||||
+|12      |Beast          ||||
+|13      |Minerals       ||||
+|14      |Time           ||||
+|15      |Sound          ||||
+|16      |Life           ||||
+|17      |Space          ||||
+|18      |Sealing        ||||
+|19      |Sealing        ||||
+|20      |Sealing        ||||
+|21      |Sealing        ||||
+|22      |Sealing        ||||
+|23      |Sealing        ||||
+|24      |Sealing        ||||
+|25      |Sealing        ||||
+|26      |Sealing        ||||
+|27      |Sealing        ||||
+|28      |Sealing        ||||
+|29      |Sealing        ||||
+|30      |Sealing        ||||
