@@ -1,13 +1,13 @@
-| **Id** | **Attribute** | **Nome** | **Damage** | **Hability** |
-|--------|---------------|----------|------------|--------------|
-|1       |Earth          ||||
-|2       |Water          ||||
-|3       |Wind           ||||
-|4       |Fire           ||||
-|5       |Lightning      ||||
-|6       |Explosion      ||||
-|7       |Ice            ||||
-|8       |Plant          ||||
+| **Id** | **Attribute** | **Nome**      | **Damage** | **Hability** |
+|--------|---------------|---------------|------------|--------------|
+|1       |Earth          |Stone Arrow    |5           ||
+|2       |Water          |Water bullets  |5           |When bullets pierce an entity, magic removes all oxygen from the entity.|
+|3       |Wind           |wind blades    |3           |Three cuts by the wind blades.|
+|4       |Fire           |Ignition Arrow |2.5         |Sets anyone hit on fire.|
+|5       |Lightning      |Charged arrow  |4           |In addition to the damage, it causes paralysis by the remaining shocks|
+|6       |Explosion      |Explosive arrow|1           |Explodes when hitting something live|
+|7       |Ice            |Ice Funeral    |4           |In addition to the damage, it freezes the person hit for a short time.|
+|8       |Plant          |Poisonous Thorn|3           |In addition to the damage caused by the thorn, it releases its enormous venom.|
 |9       |Light          ||||
 |10      |Darkness       ||||
 |11      |Permeation     ||||
