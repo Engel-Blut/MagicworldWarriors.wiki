@@ -2,7 +2,7 @@
 
 | **Attribute** | **Nome**      | **Damage** | **Hability** |
 |---------------|---------------|------------|--------------|
-|Earth          |stone arrows   |5           |There is a chance of one or 3 more arrows being released, which deal less damage.|
+|Earth          |stone arrows   |5           |has the chance to launch another arrow causing extra damage.|
 |Water          |Water bullets  |5           |When bullets pierce an entity, magic removes all oxygen from the entity.|
 |Wind           |wind blades    |3           |Three cuts by the wind blades.|
 |Fire           |Ignition Arrow |2.5         |Sets anyone hit on fire.|
