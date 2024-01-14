@@ -2,6 +2,7 @@
 
 If the user's mana reaches zero, the aura spell will be deactivated immediately.
 
+Mana consumed:
 | **Icon** | **Attribute** | **Name**       | **Potion Effect** | **Hability** |
 |----------|---------------|----------------|------------|--------------|
 |<img src="https://i.imgur.com/0hwfr4n.png" width="40" height="40">|Earth          |Dust Armor        |Absorption 10|when the user is sneaking, entities are moved away from the user|
