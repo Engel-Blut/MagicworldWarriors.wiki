@@ -1,5 +1,5 @@
 
-
+**Mana consumed:** 6
 | **Attribute** | **Nome**           | **Hability** |
 |---------------|--------------------|--------------|
 |Earth          |stone arrows        ||
