@@ -8,7 +8,7 @@
 |Fire           |Ignition Arrow      |2.5         |Sets anyone hit on fire.|
 |Lightning      |Charged arrow       |4           |In addition to the damage, it causes paralysis by the remaining shocks|
 |Explosion      |Explosive arrow     |1           |Explodes when hitting something live|
-|Ice            |Ice Funeral         |4           |In addition to the damage, it freezes the person hit for a short time.|
+|Ice            |Aurora Execution    |4           |In addition to the damage, it freezes the person hit for a short time.|
 |Plant          |Poisonous Thorn     |3           |In addition to the damage caused by the thorn, it releases its enormous venom.|
 |Light          |Punishment of Light |4.5         |In addition to the damage, it has a 70% chance of illuminating the affected entity, forcing it to no longer be able to hide.|
 |Darkness       |Wound of Darkness   |4           |The wound may rot a little, or the affected entity may completely necrote.|
