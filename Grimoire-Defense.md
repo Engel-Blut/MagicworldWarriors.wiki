@@ -11,8 +11,8 @@
 |Ice            |Ice Funeral            ||
 |Plant          |field of thorns        ||
 |Light          |Light of confusion     ||
-|Darkness       |invocation of darkness ||
-|Permeation     |movement of despair    ||
+|Darkness       |Invocation of darkness ||
+|Permeation     |Movement of despair    ||
 |Beast          |||
 |Minerals       |||
 |Time           |||
