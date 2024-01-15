@@ -6,9 +6,9 @@
 |Water          |Pressure            ||
 |Wind           |Gust of wind        ||
 |Fire           |Blazing             ||
-|Lightning      |||
-|Explosion      |||
-|Ice            |||
+|Lightning      |Electric current    ||
+|Explosion      |Detonation          ||
+|Ice            |Ice Funeral         ||
 |Plant          |||
 |Light          |||
 |Darkness       |||
