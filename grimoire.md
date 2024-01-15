@@ -4,6 +4,8 @@ To be able to use spells, it is necessary to carry the grimoire in your hand, so
 the grimorio carries a symbol marked on its cover that due to tradition remains the same, the origin of this symbol and are the colors of the first discovered [attributes](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes), being them  
 
 # Mode 
+The mode is selected using the "mode selection" key button.
+
 | **Mode**     | **function** |
 |--------------|--------------|
 |[Book](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Book)                   |View player information.|
@@ -13,11 +15,12 @@ the grimorio carries a symbol marked on its cover that due to tradition remains 
 |[Supplementary](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Supplementary) |Use the Supplementary spell.|
 |[Supreme](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Supreme)             |Use the Supreme spell.|
 
-## Design
+# Design
 Center: light and darkness  
 sides: Wind, Water, Earth and Fire  
 Tips: Lightning, Ice, Plant and Explosion  
 
 ![](https://i.imgur.com/Ns1DlGw.png)  
-**Recipe**  
+
+# Recipe
 ![crafting](https://i.imgur.com/9przf9w.png)
