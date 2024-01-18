@@ -2,17 +2,17 @@
 
 | **Attribute** | **Nome**           | **Hability** |
 |---------------|--------------------|--------------|
-|Earth          |stone arrows        ||
-|Water          |Water bullets       ||
-|Wind           |wind blades         ||
-|Fire           |Ignition Arrow      ||
-|Lightning      |Charged arrow       ||
-|Explosion      |Explosive arrow     ||
-|Ice            |Ice Funeral         ||
-|Plant          |Poisonous Thorn     ||
-|Light          |Punishment of Light ||
-|Darkness       |Wound of Darkness   ||
+|Earth          |Rock golem          ||
+|Water          |Divine water shield ||
+|Wind           |                    ||
+|Fire           |Cremation           ||
+|Lightning      |Thunder             ||
+|Explosion      |Supernova           ||
+|Ice            |                    ||
+|Plant          |                    ||
+|Light          |Light Blade         ||
+|Darkness       |Black blade         ||
 |Permeation     |Invisible Soldiers  ||
-|Beast          |prey of the best    ||
-|Minerals       |Iron Spear          ||
-|Time           |Temporal wear       ||
+|Beast          |                    ||
+|Minerals       |blood ruby harpoon  ||
+|Time           |Chrono Anchor       ||
