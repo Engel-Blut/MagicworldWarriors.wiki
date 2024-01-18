@@ -13,6 +13,6 @@
 |Light          |Healing light        |Self/Area |Light particles heal wounds.|
 |Darkness       |Soldier of darkness  |Self      |Depending on the light level, it heals a lot or a little.|
 |Permeation     |Detection            |Self/Area |Detect nearby people.|
-|Beast          |                     |||
-|Minerals       |                     |||
+|Beast          |Animal spirit        |Self      |You gain benefits based on which animals you have within 50 blocks.|
+|Minerals       |reconstruction       |Self      |restores any item in the player's hand.|
 |Time           |Temporal Refuge      |Self      |A temporal bubble is created that protects the user from external damage.|
