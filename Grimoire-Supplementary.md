@@ -4,8 +4,8 @@
 |---------------|---------------------|--------------|
 |Earth          |Sandstorm            ||
 |Water          |Bubble bath          ||
-|Wind           |Wind cuffs           ||
-|Fire           |Flame containment    ||
+|Wind           |                     ||
+|Fire           |                     ||
 |Lightning      |Lightning whip       ||
 |Explosion      |Explosion eardrums   ||
 |Ice            |Ice regeneration     ||
@@ -14,5 +14,5 @@
 |Darkness       |Soldier of darkness  ||
 |Permeation     |Detection            ||
 |Beast          |                     ||
-|Minerals       |Iron Spear           ||
+|Minerals       |                     ||
 |Time           |acceleration of time ||
