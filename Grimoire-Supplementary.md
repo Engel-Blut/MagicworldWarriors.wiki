@@ -1,18 +1,18 @@
 
 
-| **Attribute** | **Nome**           | **Hability** |
-|---------------|--------------------|--------------|
-|Earth          |stone arrows        ||
-|Water          |Water bullets       ||
-|Wind           |wind blades         ||
-|Fire           |Ignition Arrow      ||
-|Lightning      |Charged arrow       ||
-|Explosion      |Explosive arrow     ||
-|Ice            |Ice Funeral         ||
-|Plant          |Poisonous Thorn     ||
-|Light          |Punishment of Light ||
-|Darkness       |Wound of Darkness   ||
-|Permeation     |Invisible Soldiers  ||
-|Beast          |caçada    ||
-|Minerals       |Iron Spear          ||
-|Time           |Temporal wear       ||
+| **Attribute** | **Nome**            | **Hability** |
+|---------------|---------------------|--------------|
+|Earth          |Sandstorm            ||
+|Water          |Bubble bath          ||
+|Wind           |Wind cuffs           ||
+|Fire           |Flame containment    ||
+|Lightning      |Lightning whip       ||
+|Explosion      |Explosion eardrums   ||
+|Ice            |Ice regeneration     ||
+|Plant          |healing pollen       ||
+|Light          |Healing light        ||
+|Darkness       |Soldier of darkness  ||
+|Permeation     |Detection            ||
+|Beast          |                     ||
+|Minerals       |Iron Spear           ||
+|Time           |acceleration of time ||
