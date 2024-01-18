@@ -8,7 +8,7 @@
 |Fire           |Arcane Flames        |Self      |Converts heat into mana.|
 |Lightning      |Lightning whip       |Self      |Can use the whip as a grappling hook.|
 |Explosion      |Explosion eardrums   |Area      |Explodes the person's eardrums and leaves them dizzy.|
-|Ice            |Ice regeneration     |Self      |Ice closes and heals your wounds.|
+|Ice            |Frost Rebirth        |Self      |Ice closes and heals your wounds.|
 |Plant          |healing pollen       |Self/Area |Magic pollen heals your life.|
 |Light          |Healing light        |Self/Area |Light particles heal wounds.|
 |Darkness       |Soldier of darkness  |Self      |Depending on the light level, it heals a lot or a little.|
