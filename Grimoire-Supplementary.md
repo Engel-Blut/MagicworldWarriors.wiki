@@ -2,17 +2,17 @@
 
 | **Attribute** | **Nome**            | **Type** | **Hability** |
 |---------------|---------------------|----------|--------------|
-|Earth          |Sandstorm            |Area      |Sand storm comes whoever is around|
-|Water          |Bubble bath          |Self/Area |Regenerates life and removes fire and poison|
+|Earth          |Sandstorm            |Area      |Sand storm comes whoever is around.|
+|Water          |Bubble bath          |Self/Area |Regenerates life and removes fire and poison.|
 |Wind           |Sky Walker           |Self      |Create air platforms, allowing them to move through the air easily.|
-|Fire           |                     |||
-|Lightning      |Lightning whip       |Self      |Can use the whip as a grappling hook|
-|Explosion      |Explosion eardrums   |Area      |Explodes the person's eardrums and leaves them dizzy|
-|Ice            |Ice regeneration     |Self      |Ice closes and heals your wounds|
-|Plant          |healing pollen       |Self/Area |Magic pollen heals your life|
-|Light          |Healing light        |Self/Area |Light particles heal wounds|
-|Darkness       |Soldier of darkness  |Self      |Depending on the light level, it heals a lot or a little|
-|Permeation     |Detection            |Self/Area |Detect nearby people|
+|Fire           |Arcane Flames        |Self      |Converts heat into mana.|
+|Lightning      |Lightning whip       |Self      |Can use the whip as a grappling hook.|
+|Explosion      |Explosion eardrums   |Area      |Explodes the person's eardrums and leaves them dizzy.|
+|Ice            |Ice regeneration     |Self      |Ice closes and heals your wounds.|
+|Plant          |healing pollen       |Self/Area |Magic pollen heals your life.|
+|Light          |Healing light        |Self/Area |Light particles heal wounds.|
+|Darkness       |Soldier of darkness  |Self      |Depending on the light level, it heals a lot or a little.|
+|Permeation     |Detection            |Self/Area |Detect nearby people.|
 |Beast          |                     |||
 |Minerals       |                     |||
 |Time           |Temporal Refuge      |Self      |A temporal bubble is created that protects the user from external damage.|
