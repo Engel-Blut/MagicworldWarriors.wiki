@@ -15,4 +15,4 @@
 |Permeation     |Detection             |Self/Area |Detect nearby people.|
 |Beast          |Animal spirit         |Self      |You gain benefits based on which animals you have within 50 blocks.|
 |Minerals       |reconstruction        |Self      |restores any item in the player's hand.|
-|Time           |Temporal Refuge       |Self      |A temporal bubble is created that protects the user from external damage.|
+|Time           |Time dash             |Self      |Moved to the nearest entity.|
