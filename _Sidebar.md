@@ -2,7 +2,7 @@
 
 ***
 
-[![](https://i.imgur.com/HA1mzCe.png) **Download and Settings**](https://github.com/Engel-Blut/MagicWorld/wiki/download-settings)  
+![](https://i.imgur.com/HA1mzCe.png) **Download and Settings**](https://github.com/Engel-Blut/MagicWorld/wiki/download-settings)  
 [![](https://i.imgur.com/OdcQWgs.png) **Changelog**](https://github.com/Engel-Blut/MagicWorld/wiki/changelog)  
 [![](https://i.imgur.com/tiDLLPi.png) **Project**](https://github.com/Engel-Blut/MagicWorld/wiki/project)  
 [![](https://i.imgur.com/ztDLcVI.png) **Credits**](https://github.com/Engel-Blut/MagicWorld/wiki/credits)  
