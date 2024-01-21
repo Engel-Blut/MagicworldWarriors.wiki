@@ -15,4 +15,4 @@
 |Permeation     |Movement of despair    |10         |Teleport wherever you are looking.|
 |Beast          |Call of the pack       |0          |Summons a wolf to help.|
 |Minerals       |Crystallization        |5          |Crystallizes to nearby entities.|
-|Time           |Time dash              |15         |Moved to the nearest entity.|
+|Time           |Temporal Refuge        |0          |A temporal bubble is created that protects the user from external damage.|
