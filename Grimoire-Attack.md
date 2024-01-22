@@ -12,7 +12,7 @@
 |Plant          |Poisonous Thorn     |3           |In addition to the damage caused by the thorn, it releases its enormous venom.|
 |Light          |Punishment of Light |4.5         |In addition to the damage, it has a 70% chance of illuminating the affected entity, forcing it to no longer be able to hide.|
 |Darkness       |Wound of Darkness   |4           |The wound may rot a little, or the affected entity may completely necrote.|
-|Permeation     |Invisible Soldiers  |0           |Fecause he who keeps hidden would fight, put his power to fight for you.|
-|Beast          |prey of the best    |0           |Fangs come out of the ground to attack whoever was hit.|
-|Minerals       |Iron Spear          |0           |The damage dealt is half the life of the entity hit.|
-|Time           |Temporal wear       |0           |Causes a smaller amount of damage, the number of times this wear will happen is based on the amount of mana the entity has.|
+|Permeation     |invisible arrows    |?           |when you are hit by the main arrow you are hit by the others.|
+|Beast          |prey of the best    |?           |Fangs come out of the ground to attack whoever was hit.|
+|Minerals       |Iron Spear          |?           |The damage dealt is half the life of the entity hit.|
+|Time           |Temporal wear       |?           |Causes a smaller amount of damage, the number of times this wear will happen is based on the amount of mana the entity has.|
