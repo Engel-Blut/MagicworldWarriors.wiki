@@ -2,7 +2,6 @@
 
 **[ ! ] Some recipes need to be made using the MagicWorld mod crafting methods, for information on [click here](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)**
 
-[**Attribute Stars**](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Stars)  
 [**Attribute Stones**](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Stones)  
 
 ### **Items**
