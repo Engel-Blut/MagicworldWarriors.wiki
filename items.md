@@ -1,8 +1,9 @@
-**This page will have several tables to be able to separate the items in a way that leaves them organized.**  
 
-**[ ! ] Some recipes need to be made using the MagicWorld mod crafting methods, for information on [click here](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)**
+**This page is made to show the texture, name and function of the item, the recipes can be accessed by clicking on the link below or above the name of the item in the tables.**
 
-[**Attribute Stones**](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Stones)  
+[Recipes Page](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)**
+
+
 
 ### **Items**
 | **Texture**                         | **Name**                                                                               | **Information**  |
@@ -14,6 +15,7 @@
 
 
 
+[**Attribute Stones**](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Stones)  
 
 
 
