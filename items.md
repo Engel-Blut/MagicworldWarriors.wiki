@@ -8,8 +8,8 @@
 ### **Random Items**
 | **Texture**                         | **Name**        | **Crafting method** | **Recipe or information**           |
 |:-----------------------------------:|-----------------|---------------------|-------------------------------------|
-|![](https://i.imgur.com/yRRAZgZ.png) |Grimoire         |Crafting table       |![](https://i.imgur.com/jtLFsKX.png)
-|![](https://i.imgur.com/KVlB8WX.png) |Magic crystal    |Ore or Block to item |Break the magic crystal ore block or place the magic crystal block on the crafting table and it transforms into nine magic crystals|
+|![](https://i.imgur.com/yRRAZgZ.png) |Grimoire         |Crafting table       |![](StarRecipe)
+|![](https://i.imgur.com/KVlB8WX.png) |Magic crystal    |Ore or Block to item |![](https://i.imgur.com/iB9Zi9H.png) or Break the magic crystal ore block|
 |![](https://i.imgur.com/qZhCrxc.png) |Reinforced Stick |Smithing table       |![](https://i.imgur.com/Ak2daWL.png)
 |![](https://i.imgur.com/8s6wYP6.png) |Empty Sphere     |Crafting table       |![](https://i.imgur.com/9uWTcFC.png) |
 |![](https://i.imgur.com/TDLIdBD.png) |Water Sphere     |Right click          |Holding an empty sphere right click on a block of water.|
