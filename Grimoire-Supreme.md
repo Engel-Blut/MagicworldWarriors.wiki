@@ -16,3 +16,6 @@
 |Beast          |                    ||
 |Minerals       |blood ruby harpoon  ||
 |Time           |Chrono Anchor       ||
+|Sound          |Requiem aeternam||
+|Life           |Eternal life||
+|Space          |Dimensional banishment||
