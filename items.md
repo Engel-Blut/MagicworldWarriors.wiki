@@ -8,9 +8,9 @@
 ### **Random Items**
 | **Texture**                         | **Name**        | **Crafting method** | **Recipe** | **Information**        |
 |:-----------------------------------:|-----------------|---------------------|------------|------------------------|
-|![](https://i.imgur.com/4vC8dp1.png) |Arcanediak       |Crafting table       |![](https://i.imgur.com/0F1nFCe.png) ||
-|![](https://i.imgur.com/XJsdXpx.png) |Grimoire         |Crafting table       |![](https://i.imgur.com/LPfu0zK.png) ||
-|![](https://i.imgur.com/nEZ2jIM.png) |Magic crystal    |Ore or Block to item |![](https://i.imgur.com/iB9Zi9H.png) |
+|<img src="https://i.imgur.com/4vC8dp1.png" width="50" height="50"> |Arcanediak       |Crafting table       |![](https://i.imgur.com/0F1nFCe.png) ||
+|<img src="https://i.imgur.com/XJsdXpx.png" width="50" height="50"> |Grimoire         |Crafting table       |![](https://i.imgur.com/LPfu0zK.png) ||
+|<img src="https://i.imgur.com/nEZ2jIM.png" width="50" height="50"> |Magic crystal    |Ore or Block to item |![](https://i.imgur.com/iB9Zi9H.png) |
 or Break the magic crystal ore block|
 
 
