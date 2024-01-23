@@ -15,7 +15,7 @@ The mode is selected using the "mode selection" key button.
 |![](https://i.imgur.com/Qdw7lCn.png) |[Supplementary](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Supplementary) |Use the Supplementary spell.|
 |![](https://i.imgur.com/Q6A1t5y.png) |[Supreme](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Supreme)             |Use the Supreme spell.|
 
-# Grimoire
+# Key Button
 
 # Design
 Center: light and darkness  
