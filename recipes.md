@@ -1,1 +1,1 @@
-[click here](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Stars)
+[Attribute Stars](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Stars)
