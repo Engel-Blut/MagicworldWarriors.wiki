@@ -1,7 +1,7 @@
 
 **This page is made to show the texture, name and function of the item, the recipes can be accessed by clicking on the link below or above the name of the item in the tables.**
 
-[Recipes Page](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)**
+[Recipes Page](https://github.com/Engel-Blut/MagicWorld/wiki/recipes)
 
 
 
