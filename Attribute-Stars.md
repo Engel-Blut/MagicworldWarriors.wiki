@@ -16,8 +16,8 @@
 |![](https://i.imgur.com/wy4u6U7.png) |Plant Attribute Star      |Magic Altar          |![](https://i.imgur.com/IfJqcYg.png) |
 |![](https://i.imgur.com/qbaoDJP.png) |Light Attribute Star      |Magic Altar          |![](https://i.imgur.com/t5BGCtu.png) |
 |![](https://i.imgur.com/w86n63a.png) |Darkness Attribute Star   |Magic Altar          |![](https://i.imgur.com/KVAHQyl.png) |
-|![](https://i.imgur.com/RUJSugZ.png) |Permeation Attribute Star |Magic Altar          |![](https://i.imgur.com/6sBVvgv.png) |
-|![](https://i.imgur.com/oXJVEAl.png) |Beast Attribute Star      |Magic Altar          |![]() |
-|![](https://i.imgur.com/29Py3vR.png) |Minerals Attribute Star   |Magic Altar          |![]() |
-|![](https://i.imgur.com/MNTAR3Y.png) |Time Attribute Star       |Magic Altar          |![]() |
+|![](https://i.imgur.com/RUJSugZ.png) |Permeation Attribute Star |Magic Altar          |![](https://i.imgur.com/NwzYHt4.png |
+|![](https://i.imgur.com/oXJVEAl.png) |Beast Attribute Star      |Magic Altar          |![](https://i.imgur.com/6sBVvgv.png) |
+|![](https://i.imgur.com/29Py3vR.png) |Minerals Attribute Star   |Magic Altar          |![](https://i.imgur.com/nrJdUq6.png) |
+|![](https://i.imgur.com/MNTAR3Y.png) |Time Attribute Star       |Magic Altar          |![](https://i.imgur.com/3zNMLbA.png) |
 |![](https://i.imgur.com/MNTAR3Y.png) |       |Magic Altar          |![]() |
