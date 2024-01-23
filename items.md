@@ -5,43 +5,12 @@
 [**Attribute Stars**](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Stars)  
 [**Attribute Stones**](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Stones)  
 
-### **Random Items**
+### **Items**
 | **Texture**                         | **Name**        | **Information**  |
 |:-----------------------------------:|-----------------|------------------|
 |![](https://i.imgur.com/4vC8dp1.png) |Arcanediak       ||
 |![](https://i.imgur.com/XJsdXpx.png) |Grimoire         ||
 |![](https://i.imgur.com/nEZ2jIM.png) |Magic crystal    ||
-
-
-### **Stellarium Items**
-**For more information about armatures and tools [click here](https://github.com/Engel-Blut/MagicWorld/wiki/tools-and-armors)**  
-**Note:**All world altar crafts that are in the overworld or the end, the altar needs to see the sky
-| **Texture**                         | **Name**             | **Crafting method** | **Conditions** | **Magic crystal cost** | **Recipe** |
-|:-----------------------------------:|----------------------|---------------------|----------------|------------------------|------------|
-|![](https://i.imgur.com/qYN2epQ.png) |Stellarium ingot      |World Altar          |The end         ||![]()|
-|![](https://i.imgur.com/U048yNZ.png) |Stellarium Helmet     |World Altar          |The end         ||![](https://i.imgur.com/dPDvrBb.png)|
-|![](https://i.imgur.com/AG818Ev.png) |Stellarium Chestplate |World Altar          |The end         ||![](https://i.imgur.com/gnoX88I.png)|
-|![](https://i.imgur.com/IKsWylw.png) |Stellarium Leggings   |World Altar          |The end         ||![](https://i.imgur.com/YgXGuQn.png)|
-|![](https://i.imgur.com/8f7A8Nu.png) |Stellarium Boots      |World Altar          |The end         ||![](https://i.imgur.com/e3QwXAS.png)|
-|![](https://i.imgur.com/F0zC600.png) |Stellarium Sword      |World Altar          |The end         ||![](https://i.imgur.com/33Swj3w.png)|
-|![](https://i.imgur.com/xl992h4.png) |Stellarium Pickaxe    |World Altar          |The end         ||![](https://i.imgur.com/mo2sr9S.png)|
-|![](https://i.imgur.com/5mWVZY1.png) |Stellarium Axe        |World Altar          |The end         ||![](https://i.imgur.com/vMWmTzy.png)|
-|![](https://i.imgur.com/ydEoupR.png) |Stellarium Shovel     |World Altar          |The end         ||![](https://i.imgur.com/TNu5ryE.png)|
-|![](https://i.imgur.com/oLOpz1o.png) |Stellarium Hoe        |World Altar          |The end         ||![](https://i.imgur.com/oQDRno9.png)|
-
-### **Plants**
-| **Texture**                         | **Name**                    | **how to find** |
-|:-----------------------------------:|-----------------------------|---------------------|
-|![](https://i.imgur.com/s5xTyTv.png) |Magic rose                   |Found in the Overworld without a determined biome to appear, but right-clicking on a Rose Bush turns into a Magic Rose Bush using a heart of your life |
-|![](https://i.imgur.com/yK4j9Se.png) |Golden trumpet tree sappling |                     |
-
-### **Foods**
-| **Texture**                         | **Name**             | **Crafting method** | **Recipe**                          |
-|:-----------------------------------:|----------------------|---------------------|-------------------------------------|
-|![](https://i.imgur.com/tX8T5qn.png) |Magic Crystal Apple   |Crafting table       |![](https://i.imgur.com/mgiHPnO.png) |
-
-
-
 
 
 
