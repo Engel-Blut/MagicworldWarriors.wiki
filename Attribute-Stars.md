@@ -5,7 +5,7 @@
 | **Texture**                         | **Name**                 | **Crafting method** | **Recipe**    |
 |:-----------------------------------:|--------------------------|---------------------|-----------------|
 |![](https://i.imgur.com/UelLvpv.png) |Empty Attribute Star      |Crafting table       |![](https://i.imgur.com/BJAo7bA.png) |
-|![](https://i.imgur.com/z0fusaJ.png) |Reset Attribute Star      |Magic Altar          |![]() |
+|![](https://i.imgur.com/z0fusaJ.png) |Reset Attribute Star      |Magic Altar          |![](https://i.imgur.com/kY5zEai.png) |
 |![](https://i.imgur.com/NbvKaGE.png) |Earth Attribute Star      |Magic Altar          |![](https://i.imgur.com/vM8SGRG.png) |
 |![](https://i.imgur.com/i0mEeLP.png) |Water Attribute Star      |Magic Altar          |![](https://i.imgur.com/ovZVlCC.png) |
 |![](https://i.imgur.com/kdFfhgm.png) |Wind Attribute Star       |Magic Altar          |![](https://i.imgur.com/1EWCoQI.png) |
