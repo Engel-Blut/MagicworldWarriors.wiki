@@ -6,11 +6,11 @@
 [**Attribute Stones**](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Stones)  
 
 ### **Items**
-| **Texture**                         | **Name**        | **Information**  |
-|:-----------------------------------:|-----------------|------------------|
-|![](https://i.imgur.com/4vC8dp1.png) |Arcanediak       ||
-|![](https://i.imgur.com/XJsdXpx.png) |Grimoire         ||
-|![](https://i.imgur.com/nEZ2jIM.png) |Magic crystal    ||
+| **Texture**                         | **Name**                                                                           | **Information**  |
+|:-----------------------------------:|------------------------------------------------------------------------------------|------------------|
+|![](https://i.imgur.com/4vC8dp1.png) |[Arcanediak](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item)    ||
+|![](https://i.imgur.com/XJsdXpx.png) |[Grimoire](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item)      ||
+|![](https://i.imgur.com/nEZ2jIM.png) |[Magic crystal](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item) ||
 
 
 
