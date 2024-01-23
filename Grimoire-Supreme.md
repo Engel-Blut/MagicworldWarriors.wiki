@@ -19,3 +19,4 @@
 |Sound          |Requiem aeternam||
 |Life           |Eternal life||
 |Space          |Dimensional banishment||
+|Sealing        |Death seal||
