@@ -1,4 +1,4 @@
-[![name](https://i.imgur.com/JDBpaYC.png)](https://github.com/Engel-Blut/MagicWorld/wiki)  
+[![name](https://i.imgur.com/7Uh8KXA.png)](https://github.com/Engel-Blut/MagicWorld/wiki)  
 
 ***
 
