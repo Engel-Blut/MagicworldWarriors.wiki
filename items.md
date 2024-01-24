@@ -8,7 +8,7 @@
 ### **Items**
 | **Texture**                         | **Name**                                                                               | **Information**  |
 |:-----------------------------------:|----------------------------------------------------------------------------------------|------------------|
-|<img src="https://i.imgur.com/upu4vNH.png" width="128" height="128"> |[Arcanediak](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item)        |Nagic world warrior mod guide book|
+|<img src="https://i.imgur.com/upu4vNH.png" width="16" height="16"> |[Arcanediak](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item)        |Nagic world warrior mod guide book|
 |<img src="https://i.imgur.com/ujRGlQQ.png" width="32" height="32"> |[Grimoire](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item)          |Book to use the spells next to the key buttons [Click Here](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Key-Button)|
 |<img src="https://i.imgur.com/mLnKUK5.png" width="128" height="128"> |[Wand](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item)          |Wand with different modes, each with its own usefulness.|
 |<img src="https://i.imgur.com/vurR5DS.png" width="32" height="32"> |[Attribute Star](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Stars) |Item that gives the star attribute to whoever uses them.|
