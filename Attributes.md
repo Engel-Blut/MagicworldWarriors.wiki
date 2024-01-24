@@ -1,6 +1,7 @@
-Magic attributes can be divided into four types and may be: elemental, derivative or irregular
 
 ### **Types of attributes**
+Magic attributes can be divided into four types and may be: elemental, derivative or irregular
+
 | **Name** | **Description** | **Curiosities** |
 |:--------:|-----------------|-----------------|
 |<img src="https://i.imgur.com/3ElUQY7.png" width="50" height="50"> **Elemental:** |All the attributes of this type are closest to nature. |Elemental type attributes have an advantage when using "natural" type spells |
