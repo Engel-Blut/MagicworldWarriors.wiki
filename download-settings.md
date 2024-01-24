@@ -1,13 +1,14 @@
-# Available version and dependencies
+# Download
+## Available version and dependencies
 |Minecraft Version|Mod version|Dependencies|Link|
 |-----------------|-----------|------------|----|
 |1.20.1           |?          |None        ||
 |?                |?          |None        ||
 
-# Download
+## Sites with download available
 **Curse:**
 
-
-# Buttons
+# Settings
+## Buttons
 All buttons are in the Creative Mode part of the controls.
 
