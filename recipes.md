@@ -12,7 +12,7 @@
 |Grimoire         |Crafting table                    |![](https://i.imgur.com/LPfu0zK.png) |
 |Magic crystal    |Ore or Block to item              |![](https://i.imgur.com/iB9Zi9H.png) |
 
-
+# **Block**
 # **Block**
 
 
