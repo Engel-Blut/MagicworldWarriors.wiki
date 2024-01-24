@@ -4,6 +4,7 @@ Mod in constant development, if you find an error report and if you have an idea
 
 # About
 Mod created due to inspiration from black clover and several other animes, cartoons, series, films and games and several crazy ideas from my head.
+
 My goal in creating this mod is to create a mod with some fun and powerful spells for you to use alone, but mainly to use with your friends in multiplayer.
 
 # Contact forms
