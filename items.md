@@ -16,7 +16,6 @@
 
 
 
-[**Attribute Stones**](https://github.com/Engel-Blut/MagicWorld/wiki/Attribute-Stones)  
 
 
 
