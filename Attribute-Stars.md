@@ -1,10 +1,15 @@
+# About
 **Attribute star is the item that allows you to define your attribute.**
 
 * Empty Star is only used for crafting. 
 * Reset Star removes any attribute and removes the level of whoever uses it.
 
-## **Attribute Stars Recipe**
+# How to use
+Having the chosen attribute star in hand, right-click, a star will be removed and your attribute will be defined.
 
+
+
+# **Attribute Stars Recipe**
 | **Texture**                         | **Name**                 | **Crafting method** | **Recipe** |
 |:-----------------------------------:|--------------------------|---------------------|------------|
 |![](https://i.imgur.com/UelLvpv.png) |Empty Attribute Star      |Crafting table       |![](https://i.imgur.com/BJAo7bA.png) |
