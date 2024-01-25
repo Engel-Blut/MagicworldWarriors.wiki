@@ -17,5 +17,4 @@
 # **Block**
 # **Block**
 
-https://i.imgur.com/5F2oKG7.png
 
