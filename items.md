@@ -13,7 +13,7 @@
 |<img src="https://i.imgur.com/mLnKUK5.png" width="16" height="16"> |[Wand](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item)          |Wand with different modes, each with its own usefulness. [Key Buttons](https://github.com/Engel-Blut/MagicworldWarriors/wiki/download-settings#buttons)|
 |<img src="https://i.imgur.com/vurR5DS.png" width="16" height="16"> |[Attribute Star](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Stars) |Item that gives the star attribute to whoever uses them.|
 |<img src="https://i.imgur.com/nEZ2jIM.png" width="16" height="16"> |[Magic crystal](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item)     |Basic item for several crafts and can be used as fuel in the mod.|
-
+|<img src="https://i.imgur.com/U5Wapa2.png" width="16" height="16"> |[Reinforced Stick](https://github.com/Engel-Blut/MagicworldWarriors/wiki/recipes#item)     |item useful for crafting other items.|
 
 
 
