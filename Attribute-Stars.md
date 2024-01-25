@@ -1,4 +1,5 @@
-* **Attribute star is the item that allows you to define your attribute.**
+**Attribute star is the item that allows you to define your attribute.**
+
 * Empty Star is only used for crafting. 
 * Reset Star removes any attribute and removes the level of whoever uses it.
 
