@@ -9,4 +9,5 @@
 **Curse:**
 
 # Settings
-
+## Buttons
+All buttons are in the Creative Mode part of the controls.
