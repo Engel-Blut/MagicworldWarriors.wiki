@@ -1,6 +1,7 @@
 *Every aura spell receives resistance effect*, the level of the effect depends on the amount of mana the user has, if it has 10 mana (full bar) the user will receive *resistance 10*
 
 If the user's mana reaches zero, the aura spell will be deactivated immediately.
+Because of this, although the mana consumption to activate an aura is 8, it takes 9 or more for it to be active.
 
 **Mana consumed:** 8
 | **Icon** | **Attribute** | **Name**       | **Potion Effect** | **Hability** |
