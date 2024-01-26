@@ -59,5 +59,6 @@ Due to its origin an attribute can be a middle ground between two classes.
 | 18     |<img src="https://i.imgur.com/YNklRmb.png" width="75" height="75">| Sealing    |Irregular   |Support    |
 | ?     |<img src="" width="75" height="75">| Chance              |???|???    |
 | ?     |<img src="" width="75" height="75">| mythological        |???|???    |
-| ?     |<img src="" width="75" height="75">| Cosmic              |???|???    |
-| ?     |<img src="" width="75" height="75">| mythological        |???|???    |
+| ?     |<img src="" width="75" height="75">| Sun                 |???|???    |
+| ?     |<img src="" width="75" height="75">| Moon                |???|???    |
+| ?     |<img src="" width="75" height="75">| Star                |???|???    |
