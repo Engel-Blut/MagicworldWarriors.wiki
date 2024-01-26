@@ -16,7 +16,7 @@
 [![](https://i.imgur.com/HFH4r3p.png) **Blocks**](https://github.com/Engel-Blut/MagicWorld/wiki/blocks)  
 [![](https://i.imgur.com/iDD5yyn.png) **Tools And Armors**](https://github.com/Engel-Blut/MagicWorld/wiki/tools-and-armors)  
 [![](https://i.imgur.com/PysEmeB.png) **Environment**](https://github.com/Engel-Blut/MagicWorld/wiki/environment)  
-[![](https://i.imgur.com/X6B8NIG.png) **Biomes  and Dimensions**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Biomes-and-Dimensions)
+[![](https://i.imgur.com/X6B8NIG.png) **Dimensions and Biomes**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Dimensions-and-Biomes)
 
 [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)
 * [![](https://i.imgur.com/vurR5DS.png) **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
