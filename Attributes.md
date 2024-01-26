@@ -57,9 +57,6 @@ Due to its origin an attribute can be a middle ground between two classes.
 | 16     |<img src="https://i.imgur.com/yii3pJ6.png" width="75" height="75">| Life       |Irregular   |Support    |
 | 17     |<img src="https://i.imgur.com/i6XiM0f.png" width="75" height="75">| Space      |Irregular   |Support    |
 | 18     |<img src="https://i.imgur.com/YNklRmb.png" width="75" height="75">| Sealing    |Irregular   |Support    |
-| ?     |<img src="" width="75" height="75">| Chance              |???|???    |
-| ?     |<img src="" width="75" height="75">| Sewing              |???|???    |
-| ?     |<img src="" width="75" height="75">| Sun                 |???|???    |
-| ?     |<img src="" width="75" height="75">| Moon                |???|???    |
-| ?     |<img src="" width="75" height="75">| Star                |???|???    |
-| ?     |<img src="" width="75" height="75">| mythological        |???|???    |
+
+
+ideas for the future: Chance, sewing, sun, moon, star, mythological, mirror, Transmutation, gravity, food,
