@@ -6,7 +6,7 @@ Magic attributes can be divided into three types and may be: elemental, derivati
 |:--------:|-----------------|-----------------|
 |<img src="https://i.imgur.com/3ElUQY7.png" width="50" height="50"> **Elemental:** |All the attributes of this type are closest to nature. |Elemental type attributes have an advantage when using "Supreme" type spells |
 |<img src="https://i.imgur.com/tnEGw9l.png" width="50" height="50"> **Derivative:** |Derived type attributes are attributes that are variants of an attribute or have the interference of more than one attribute in its creation.  |The minerals attribute is derived from the earth attribute for example |
-|<img src="https://i.imgur.com/j76ocEA.png" width="50" height="50"> **Irregular:** |Attributes of the irregular type, are attributes that are not derived or  a specific elemental attribute or is not yet aware of their source to become and uncertain. |They are attributes with unpredictable spells. |
+|<img src="https://i.imgur.com/j76ocEA.png" width="50" height="50"> **Irregular:** |Attributes of the irregular type, are attributes that are not derived or  a specific elemental attribute or is not yet aware of their source to become and uncertain. |These are attributes with an undetermined origin. |
 
 
 
