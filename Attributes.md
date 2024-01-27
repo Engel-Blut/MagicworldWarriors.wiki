@@ -13,7 +13,7 @@ Magic attributes can be divided into three types and may be: elemental, derivati
 
 
 ### **Types of attribute class**
-Magic attributes besides division in four types, defining or not their origin also has a division into three possible classes  
+Magic attributes besides division in three types, defining or not their origin also has a division into three possible classes  
 
 Each attribute has multiple spell types of a class, so defining the class defines the likely area of that attribute and better.
 
