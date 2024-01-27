@@ -22,7 +22,7 @@ Each attribute has multiple spell types of a class, so defining the class define
 
 Due to its origin an attribute can be a middle ground between two classes. 
  
-| **Icon** | **spell** |  
+| **Icon** | **|Type** |  
 |----------|-----------|
 |<img src="https://i.imgur.com/HWE67Zo.png" width="50" height="50">|Ofensive  |  
 |<img src="https://i.imgur.com/EEpuKOu.png" width="50" height="50">|Defensive |  
