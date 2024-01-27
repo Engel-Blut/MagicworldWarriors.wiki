@@ -1,5 +1,8 @@
+## How to get a magical attribute?
+You obtain a magic attribute using an attribute star. We have a page explaining how to make and use it.
+[Attributes Star Page](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Stars)
 
-### **Types of attributes**
+## **Types of attributes**
 Magic attributes can be divided into three types and may be: elemental, derivative or irregular
 
 | **Name** | **Description** | **Curiosities** |
@@ -12,7 +15,7 @@ Magic attributes can be divided into three types and may be: elemental, derivati
 
 
 
-### **Types of attribute class**
+## **Types of attribute class**
 Magic attributes besides division in three types, defining or not their origin also has a division into three possible classes  
 
 Each attribute has multiple spell types of a class, so defining the class defines the likely area of that attribute and better.
@@ -36,7 +39,7 @@ Due to its origin an attribute can be a middle ground between two classes.
 
 
 
-### **Attributes Table**
+## **Attributes Table**
 | **ID** | **Icon** | **Attribute** | **Type**   | **Class** |
 |:------:|----------|---------------|------------|-----------|
 | 1      |<img src="https://i.imgur.com/hNKSuTw.png" width="75" height="75">| Earth      |Elemental   |Defensive  |
