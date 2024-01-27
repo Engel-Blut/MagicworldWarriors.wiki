@@ -14,11 +14,11 @@ When spending mana, to recover you will need to have nutrients to convert them t
 
 | **spell**   | **Coast** | **Cooldown** | 
 |-------------|-----------|--------------|
-|Aura         |100        |10 Minutes    |
-|Attack       |70         |2 Minutes     |
-|Defense      |60         |2 Minutes     |
-|Supplementary|50         |2 Minutes     |
-|Natural      |100        |30 Minutes    |
+|Aura         |8          |5 Minutes    |
+|Attack       |7          |1 Minutes     |
+|Defense      |6          |1 Minutes     |
+|Supplementary|5          |1 Minutes     |
+|Supreme      |10         |15 Minutes    |
 
 
 
