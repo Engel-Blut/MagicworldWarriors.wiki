@@ -14,7 +14,7 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 |<img src="https://i.imgur.com/o2OiVRU.png" width="40" height="40">|Explosion      |Explosive aura    |Absorption 5|Constantly explodes anyone who approaches|
 |<img src="https://i.imgur.com/Nj29pfx.png" width="40" height="40">|Ice            |Ice sheet         |Absorption 5, Strenght 3 and Regeneration 1|When attacked, the enemy is frozen.|
 |<img src="https://i.imgur.com/wDYWUtU.png" width="40" height="40">|Plant          |Nature's aura     |Regeneration 3, Haste 3, speed 3, Strenght 3, Jump Boost 3 and Saturation, If it's night, the effects decrease by 1 level|a poisonous presence|
-|<img src="https://i.imgur.com/5wXaPKQ.png" width="40" height="40">|Light          |Soldier of light  |Speed 3, Haste 3 and freedom to fly|can move freely by pressing ctrl|
+|<img src="https://i.imgur.com/5wXaPKQ.png" width="40" height="40">|Light          |Soldier of light  |Speed 5, Haste 3|can move freely by pressing ctrl|
 |<img src="https://i.imgur.com/OfUoW1w.png" width="40" height="40">|Darkness       |Soldier of darkness   |Night Vision, Slow Falling 3, Strenght 3 and Speed 3|can move freely by pressing ctrl|
 |<img src="https://i.imgur.com/4SxyIS1.png" width="40" height="40">|Permeation     |The forgotten     |Invisibility, Speed 3, Haste 2 and Jump Boost 3|By pressing shift you divert all the attention of others near you.|
 |<img src="https://i.imgur.com/cAqM0kJ.png" width="40" height="40">|Beast          |Cloak of the Beast|Fire resistence, water breathing, night vision, slow falling, Haste 2, Speed 2, Jump Boost 2 and Strenght 2|Summons a beast with large fangs when attacked, how bestial and vengeful.|
