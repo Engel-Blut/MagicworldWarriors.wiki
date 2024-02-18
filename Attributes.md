@@ -31,7 +31,6 @@ Magic attributes can be divided into three types and may be: elemental, derivati
 | 13     |<img src="https://i.imgur.com/t2hSKsx.png" width="75" height="75">| Minerals   |Derivative  |
 | 14     |<img src="https://i.imgur.com/xvhfc7Q.png" width="75" height="75">| Time       |Irregular   |
 | 15     |<img src="https://i.imgur.com/9SscX6R.png" width="75" height="75">| Sound      |Derivative  |
-| 16     |<img src="https://i.imgur.com/yii3pJ6.png" width="75" height="75">| Life       |Irregular   |
 | 17     |<img src="https://i.imgur.com/i6XiM0f.png" width="75" height="75">| Space      |Irregular   |
 | 18     |<img src="https://i.imgur.com/YNklRmb.png" width="75" height="75">| Sealing    |Irregular   |
 
