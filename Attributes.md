@@ -14,8 +14,8 @@ Magic attributes can be divided into three types and may be: elemental, derivati
 
 
 ## **Attributes Table**
-| **ID** | **Icon** | **Attribute** | **Type**   | **Class** |
-|:------:|----------|---------------|------------|-----------|
+| **ID** | **Icon** | **Attribute** | **Type**   |
+|:------:|----------|---------------|------------|
 | 1      |<img src="https://i.imgur.com/hNKSuTw.png" width="75" height="75">| Earth      |Elemental   |
 | 2      |<img src="https://i.imgur.com/X2C8Y5o.png" width="75" height="75">| Water      |Elemental   |
 | 3      |<img src="https://i.imgur.com/94QWvBj.png" width="75" height="75">| Wind       |Elemental   |
