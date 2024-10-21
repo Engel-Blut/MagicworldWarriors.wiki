@@ -21,7 +21,7 @@
 [🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)
 * [![](https://i.imgur.com/vurR5DS.png) **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
 * [![](https://i.imgur.com/4vC8dp1.png) **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)    
-* [![](https://i.imgur.com/Ttq64TC.png) **Sigils**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Sigils)
+* [![](https://i.imgur.com/dpW9W74.png) **Sigils**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Sigils)
 
 [![](https://i.imgur.com/XJsdXpx.png) **Grimoire**](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire)  
 * [![](https://i.imgur.com/iNnzug2.png) **Book**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Book)    
