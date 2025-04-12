@@ -18,11 +18,6 @@
 [![](https://i.imgur.com/PysEmeB.png) **Environment**](https://github.com/Engel-Blut/MagicWorld/wiki/environment)  
 [![](https://i.imgur.com/X6B8NIG.png) **Dimensions and Biomes**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Dimensions-and-Biomes)
 
-[🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)
-* [![](https://i.imgur.com/vurR5DS.png) **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
-* [![](https://i.imgur.com/4vC8dp1.png) **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)    
-* [![](https://i.imgur.com/dpW9W74.png) **Sigils**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Sigils)
-
 [![](https://i.imgur.com/XJsdXpx.png) **Grimoire**](https://github.com/Engel-Blut/MagicWorld/wiki/grimoire)  
 * [![](https://i.imgur.com/iNnzug2.png) **Book**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Book)    
 * [![](https://i.imgur.com/oqhyvp0.png) **Aura**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Aura)    
@@ -31,6 +26,10 @@
 * [![](https://i.imgur.com/Qdw7lCn.png) **Supplementary**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Supplementary)    
 * [![](https://i.imgur.com/Q6A1t5y.png) **Supreme**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Grimoire-Supreme)    
 
+[🌈 **Magic**](https://github.com/Engel-Blut/MagicWorld/wiki/magic)
+* [![](https://i.imgur.com/4vC8dp1.png) **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)    
+* [![](https://i.imgur.com/dpW9W74.png) **Sigils**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Sigils)
+* [![](https://i.imgur.com/vurR5DS.png) **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
 
 
 ***
