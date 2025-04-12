@@ -1,9 +1,9 @@
 | **Property**  | **Details** |
 |---------------|-------------|
-**Icon** |  |
-**Attribute** | |
-**Magic Type** | |
-**Attribute Star** | |
+**Icon** | <img src="https://i.imgur.com/hNKSuTw.png" width="75" height="75"> |
+**Attribute** | Earth |
+**Magic Type** | Elemental |
+**Attribute Star** |![](https://i.imgur.com/NbvKaGE.png) [**Recipes**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Stars) |
 
 | **Icon** | **Magic** | **Name** | **Description** |
 |:--------:|-----------|----------|-----------------|
