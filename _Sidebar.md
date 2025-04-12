@@ -30,6 +30,12 @@
 * [![](https://i.imgur.com/4vC8dp1.png) **Relics**](https://github.com/Engel-Blut/MagicWorld/wiki/relics)    
 * [![](https://i.imgur.com/dpW9W74.png) **Sigils**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Sigils)
 * [![](https://i.imgur.com/vurR5DS.png) **Attributes**](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
-
+* * [![](https://i.imgur.com/vurR5DS.png) ****](https://github.com/Engel-Blut/MagicWorld/wiki/Attributes)  
+* * [![](https://i.imgur.com/vurR5DS.png) **Attribute Earth**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Earth)  
+* * [![](https://i.imgur.com/vurR5DS.png) **Attribute Water**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Water)  
+* * [![](https://i.imgur.com/vurR5DS.png) **Attribute Wind**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Wind)  
+* * [![](https://i.imgur.com/vurR5DS.png) **Attribute Fire**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Fire)  
+* * [![](https://i.imgur.com/vurR5DS.png) **Attribute Lightning**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Lightning)  
+* * [![](https://i.imgur.com/vurR5DS.png) **Attribute Explosion**](https://github.com/Engel-Blut/MagicworldWarriors/wiki/Attribute-Explosion)  
 
 ***
