@@ -44,9 +44,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 **Mana consumed:** 8
 | **Icon** | **Attribute** | **Name**       | **Potion Effect** | **Hability** |
 |----------|---------------|----------------|------------|--------------|
-|<img src="https://i.imgur.com/5wXaPKQ.png" width="40" height="40">|Light          |Soldier of light  |Speed 5, Haste 3|can move freely by pressing ctrl|
-|<img src="https://i.imgur.com/OfUoW1w.png" width="40" height="40">|Darkness       |Soldier of darkness   |Night Vision, Slow Falling 3, Strenght 3 and Speed 3|can move freely by pressing ctrl|
-|<img src="https://i.imgur.com/4SxyIS1.png" width="40" height="40">|Permeation     |The forgotten     |Invisibility, Speed 3, Haste 2 and Jump Boost 3|By pressing shift you divert all the attention of others near you.|
 |<img src="https://i.imgur.com/cAqM0kJ.png" width="40" height="40">|Beast          |Cloak of the Beast|Fire resistence, water breathing, night vision, slow falling, Haste 2, Speed 2, Jump Boost 2 and Strenght 2|Summons a beast with large fangs when attacked, how bestial and vengeful.|
 |<img src="https://i.imgur.com/TuLfqil.png" width="40" height="40">|Minerals       |Diamond skin      |Nightvision, Strenght 4, Absorption 3 and Haste 3|When having some ore in the left hand, the player receives some benefit. Here is the list of materials and their benefits (click here)|
 |<img src="https://i.imgur.com/b8K5D9p.png" width="40" height="40">|Time           |Temporal aura     |Regeneration 3, Haste 3 and Speed 3|the time around the player is different, players cannot adapt quickly enough to the negative effects of being close to someone with a temporal aura.|
@@ -64,9 +61,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 
 | **Attribute** | **Nome**           | **Damage** | **Hability** |
 |---------------|--------------------|------------|--------------|
-|Light          |Punishment of Light |4.5         |In addition to the damage, it has a 70% chance of illuminating the affected entity, forcing it to no longer be able to hide.|
-|Darkness       |Wound of Darkness   |4           |The wound may rot a little, or the affected entity may completely necrote.|
-|Permeation     |invisible arrows    |?           |when you are hit by the main arrow you are hit by the others.|
 |Beast          |prey of the best    |?           |Fangs come out of the ground to attack whoever was hit.|
 |Minerals       |Iron Spear          |?           |The damage dealt is half the life of the entity hit.|
 |Time           |Temporal wear       |?           |Causes a smaller amount of damage, the number of times this wear will happen is based on the amount of mana the entity has.|
@@ -77,9 +71,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 **Mana consumed:** 6
 | **Attribute** | **Nome**              | **Range** | **Hability** |
 |---------------|-----------------------|-----------|--------------|
-|Light          |Light of confusion     |10         |Blind to the people around.|
-|Darkness       |Invocation of darkness |10         |Summons shadow entity to attack.|
-|Permeation     |Movement of despair    |10         |Teleport wherever you are looking.|
 |Beast          |Call of the pack       |0          |Summons a wolf to help.|
 |Minerals       |Crystallization        |5          |Crystallizes to nearby entities.|
 |Time           |Temporal Refuge        |0          |A temporal bubble is created that protects the user from external damage.|
@@ -90,9 +81,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 
 | **Attribute** | **Nome**             | **Type** | **Hability** |
 |---------------|----------------------|----------|--------------|
-|Light          |Healing light         |Self/Area |Light particles heal wounds.|
-|Darkness       |Soldier of darkness   |Self      |Depending on the light level, it heals a lot or a little.|
-|Permeation     |Detection             |Self/Area |Detect nearby people.|
 |Beast          |Animal spirit         |Self      |You gain benefits based on which animals you have within 50 blocks.|
 |Minerals       |reconstruction        |Self      |restores any item in the player's hand.|
 |Time           |Time dash             |Self      |Moved to the nearest entity.|
@@ -101,9 +89,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 
 | **Attribute** | **Nome**           | **Hability** |
 |---------------|--------------------|--------------|
-|Light          |Light Blade         ||
-|Darkness       |Black blade         ||
-|Permeation     |Invisible Soldiers  ||
 |Beast          |                    ||
 |Minerals       |blood ruby harpoon  ||
 |Time           |Chrono Anchor       ||
