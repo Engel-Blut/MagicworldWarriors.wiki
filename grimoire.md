@@ -44,10 +44,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 **Mana consumed:** 8
 | **Icon** | **Attribute** | **Name**       | **Potion Effect** | **Hability** |
 |----------|---------------|----------------|------------|--------------|
-|<img src="https://i.imgur.com/7bIzBdJ.png" width="40" height="40">|Lightning      |Volatile Wrap  |Speed 5 and Haste 5|When attacked, lightning strikes nearby entities|
-|<img src="https://i.imgur.com/o2OiVRU.png" width="40" height="40">|Explosion      |Explosive aura    |Absorption 5|Constantly explodes anyone who approaches|
-|<img src="https://i.imgur.com/Nj29pfx.png" width="40" height="40">|Ice            |Glacial mantle         |Absorption 5, Strenght 3 and Regeneration 1|When attacked, the enemy is frozen.|
-|<img src="https://i.imgur.com/wDYWUtU.png" width="40" height="40">|Plant          |Real roses     |Regeneration 3, Haste 3, speed 3, Strenght 3, Jump Boost 3 and Saturation, If it's night, the effects decrease by 1 level|a poisonous presence|
 |<img src="https://i.imgur.com/5wXaPKQ.png" width="40" height="40">|Light          |Soldier of light  |Speed 5, Haste 3|can move freely by pressing ctrl|
 |<img src="https://i.imgur.com/OfUoW1w.png" width="40" height="40">|Darkness       |Soldier of darkness   |Night Vision, Slow Falling 3, Strenght 3 and Speed 3|can move freely by pressing ctrl|
 |<img src="https://i.imgur.com/4SxyIS1.png" width="40" height="40">|Permeation     |The forgotten     |Invisibility, Speed 3, Haste 2 and Jump Boost 3|By pressing shift you divert all the attention of others near you.|
@@ -68,10 +64,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 
 | **Attribute** | **Nome**           | **Damage** | **Hability** |
 |---------------|--------------------|------------|--------------|
-|Lightning      |Charged arrow       |4           |In addition to the damage, it causes paralysis by the remaining shocks|
-|Explosion      |Explosive arrow     |1           |Explodes when hitting something live|
-|Ice            |Aurora Execution    |4           |In addition to the damage, it freezes the person hit for a short time.|
-|Plant          |Poisonous Thorn     |3           |In addition to the damage caused by the thorn, it releases its enormous venom.|
 |Light          |Punishment of Light |4.5         |In addition to the damage, it has a 70% chance of illuminating the affected entity, forcing it to no longer be able to hide.|
 |Darkness       |Wound of Darkness   |4           |The wound may rot a little, or the affected entity may completely necrote.|
 |Permeation     |invisible arrows    |?           |when you are hit by the main arrow you are hit by the others.|
@@ -85,10 +77,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 **Mana consumed:** 6
 | **Attribute** | **Nome**              | **Range** | **Hability** |
 |---------------|-----------------------|-----------|--------------|
-|Lightning      |Electric current       |10         |The currents throw entities around randomly.|
-|Explosion      |Detonation             |10         |Small explosion in the surrounding entities.|
-|Ice            |Ice Funeral            |10         |Immobilizes surrounding entities.|
-|Plant          |field of thorns        |10         |Immobilizes and causes damage to surrounding entities.|
 |Light          |Light of confusion     |10         |Blind to the people around.|
 |Darkness       |Invocation of darkness |10         |Summons shadow entity to attack.|
 |Permeation     |Movement of despair    |10         |Teleport wherever you are looking.|
@@ -102,10 +90,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 
 | **Attribute** | **Nome**             | **Type** | **Hability** |
 |---------------|----------------------|----------|--------------|
-|Lightning      |electrical renovation |Self      |removes the cooldown and renews all saturation.|
-|Explosion      |Explosion eardrums    |Area      |Explodes the person's eardrums and leaves them dizzy.|
-|Ice            |Frost Rebirth         |Self      |Ice closes and heals your wounds.|
-|Plant          |healing pollen        |Self/Area |Magic pollen heals your life.|
 |Light          |Healing light         |Self/Area |Light particles heal wounds.|
 |Darkness       |Soldier of darkness   |Self      |Depending on the light level, it heals a lot or a little.|
 |Permeation     |Detection             |Self/Area |Detect nearby people.|
@@ -117,10 +101,6 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 
 | **Attribute** | **Nome**           | **Hability** |
 |---------------|--------------------|--------------|
-|Lightning      |Thunder             ||
-|Explosion      |Supernova           ||
-|Ice            |                    ||
-|Plant          |                    ||
 |Light          |Light Blade         ||
 |Darkness       |Black blade         ||
 |Permeation     |Invisible Soldiers  ||
