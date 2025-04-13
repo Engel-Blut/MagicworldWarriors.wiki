@@ -13,6 +13,5 @@
 |<img src="https://i.imgur.com/Qdw7lCn.png" width="32" height="32">| **Supplementary:** |Arcane Flames |Converts heat into mana. |Self |
 |<img src="https://i.imgur.com/Q6A1t5y.png" width="32" height="32">| **Supreme:** |Cremation | | |
 
-<img src="[URL_DA_IMAGEM](https://i.imgur.com/hNKSuTw.png)" alt="Descrição" style="border: 2px solid #ccc; border-radius: 8px; padding: 4px;" width="300"/>
 
 
