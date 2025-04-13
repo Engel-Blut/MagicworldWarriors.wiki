@@ -151,3 +151,7 @@ Because of this, although the mana consumption to activate an aura is 8, it take
 |Life           |Eternal life||
 |Space          |Dimensional banishment||
 |Sealing        |Death seal||
+
+
+| ![Imagem](https://i.imgur.com/hNKSuTw.png) | Este é um texto que aparece ao lado da imagem. Você pode escrever o quanto quiser aqui e ele vai ficar na célula ao lado da imagem. |
+|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
